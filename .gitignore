@@ -31,3 +31,4 @@ Thumbs.db
 
 # Avoid duplicating studio/assets inside individual episodes
 shorts/**/web/assets/noellyne/
+studio/assets/noellyne/raw_new/

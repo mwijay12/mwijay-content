@@ -114,3 +114,12 @@ Every episode folder MUST include an `episode.json`:
 > Build a **35-second** authentic Tanzanian Kiswahili episode in `shorts/sw-siri-tz/mtego-wa-meseji-feki-mpesa/`:
 > **Topic:** *"Mtego wa Meseji Feki ya M-Pesa: Sekunde 3 za Kuigundua Dukani"*.
 > Visual style: Warm Dar es Salaam duka counter with shelves & expressive East African shopkeeper character → glowing 3D macro phone screen cutaway comparing a real `M-PESA` sender header vs a spoofed phone-number SMS (`+255...`) → red-alert scammer twist! Write crisp natural Kiswahili in `script.txt` (zero robotic translation) and set `episode.json` (`language: "sw"`, `voicebox_engine: "chatterbox"`, `voicebox_profile: "Mwijat"`, `music_track: "studio/music/sw_eastafrica_groove.mp3"`, `no_music: true`).
+
+### Prompt 4 — Build a New Track B Official Noellyne Altraware Business Reel
+> Read `AGENTS.md`, `.agents/skills/noellyne-character-reels/SKILL.md`, and our reference Track B reel in `shorts/altraware-reels/altraware-whatsapp-5min-15s/` (`web/main.js`, `web/scene3d.js`, `audio.py`, `episode.json`).
+> Build a new **20-second** Altraware Business Reel in `shorts/altraware-reels/<slug>/` starring Noellyne (11 approved poses available in `studio/assets/noellyne/host-rig.json`, including `wave`, `point`, `desk`, `phone`, `cheer`, `ok`, `peace`, `pray`, `thumbsup`, `shrug`, `tablet`).
+> **Strict Rules:**
+> - **NEVER** put Noellyne inside a flat cartoon Three.js box room. Use the exact Editorial Studio grammar (`AltraSans` + italic `AltraSerif` headline, living parallax studio set, consistent PBR Three.js 3D Artifact Band `y: 388..918`, 2-pass studio desk apron at `SURFACE_Y = 1546`, dark caption pill).
+> - **Rock-steady presenter poise:** Audio energy drives ONLY her mouth visemes (`source-atop` clipped) — NEVER hook syllable energy to her `x`, `y`, `scale`, or `rotation` (zero body shaking!). Use calm 7-frame opacity crossfades and zero consecutive pose repeats.
+> - **Pure-tonal zero-noise SFX:** Never use white-noise/static `shaa` whooshes — use only clean glass chimes and soft marimba pops like `shorts/altraware-reels/altraware-whatsapp-5min-15s/audio.py`.
+> - Set `episode.json` with `"tts_engine": "gemini"`, `"gemini_voice": "Kore"`, `"no_music": true`, `"music_track": "studio/music/sw_eastafrica_groove.mp3"`.
