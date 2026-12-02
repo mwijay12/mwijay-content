@@ -29,6 +29,8 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# Avoid duplicating studio/assets inside individual episodes
+# Avoid duplicating studio/assets, HDRI, or GLB binaries inside individual episodes
 shorts/**/web/assets/noellyne/
+shorts/**/web/assets/*.hdr
+shorts/**/web/assets/*.glb
 studio/assets/noellyne/raw_new/

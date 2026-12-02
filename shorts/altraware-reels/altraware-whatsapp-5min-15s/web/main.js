@@ -14,34 +14,35 @@ const lerp = (a, b, t) => a + (b - a) * t;
 const smooth = (a, b, x) => { const t = clamp((x - a) / Math.max(1e-5, b - a)); return t * t * (3 - 2 * t); };
 const hash = (n) => { const x = Math.sin(n * 12.9898) * 43758.5453; return x - Math.floor(x); };
 
-// 4 Crisp Editorial Studio Atmospheres synced to exact voice pauses (516 frames @ 30fps)
+// 4 OFFICIAL LIGHT ALTRAWARE EDITORIAL STUDIO THEMES (matching Shule Altra & Astra-Fable-Sonnet!)
+// Airy warm blush-cream -> crisp sky daylight -> ivory-pearl -> sunlit mint cream (ZERO heavy dark backgrounds!)
 const BEATS = [
   {
     id: 'dm_delay', num: '01 / 04', tag: 'SIRI YA DAKIKA 5', a: 0, b: 191,
-    dark: true, bgTop: '#16111e', bgBot: '#2d1626', accent: '#f43f5e',
-    ink: '#f8fafc', muted: '#cbd5e1', cardBg: 'rgba(20, 15, 30, 0.74)', cardBorder: 'rgba(244, 63, 94, 0.36)',
-    deskTop: '#1f172a', deskFront: '#0f0b16', deskLip: '#f43f5e',
+    dark: false, bgTop: '#fffbf7', bgBot: '#f7e5df', accent: '#e11d48',
+    ink: '#18181b', muted: '#52525b', cardBg: 'rgba(255, 255, 255, 0.86)', cardBorder: 'rgba(225, 29, 72, 0.22)',
+    deskTop: '#e7d7c9', deskFront: '#d6c1b0', deskBot: '#b89f8b', deskLip: '#e11d48',
     h1: 'Kusubiri dakika 5,', h2: '70% wanakimbia!',
   },
   {
     id: 'altraware_auto', num: '02 / 04', tag: 'ALTRAWARE TECH', a: 192, b: 326,
-    dark: true, bgTop: '#061126', bgBot: '#0f2854', accent: '#38bdf8',
-    ink: '#ffffff', muted: '#93c5fd', cardBg: 'rgba(10, 26, 56, 0.70)', cardBorder: 'rgba(56, 189, 248, 0.40)',
-    deskTop: '#112240', deskFront: '#071021', deskLip: '#38bdf8',
+    dark: false, bgTop: '#f5f9ff', bgBot: '#dbeafe', accent: '#1d4ed8',
+    ink: '#0f172a', muted: '#475569', cardBg: 'rgba(255, 255, 255, 0.88)', cardBorder: 'rgba(29, 78, 216, 0.22)',
+    deskTop: '#dce6f4', deskFront: '#c6d5ea', deskBot: '#a9bdd8', deskLip: '#2563eb',
     h1: 'Tovuti na mfumo', h2: 'unaojibu papo hapo.',
   },
   {
     id: 'orders_247', num: '03 / 04', tag: 'BEI & ODA 24/7', a: 327, b: 426,
-    dark: false, bgTop: '#f6f9fd', bgBot: '#dce8f8', accent: '#0284c7',
-    ink: '#0f172a', muted: '#475569', cardBg: 'rgba(255, 255, 255, 0.88)', cardBorder: 'rgba(2, 132, 199, 0.26)',
-    deskTop: '#1e293b', deskFront: '#0f172a', deskLip: '#10b981',
+    dark: false, bgTop: '#fbfcff', bgBot: '#e2ecf8', accent: '#0284c7',
+    ink: '#0f172a', muted: '#475569', cardBg: 'rgba(255, 255, 255, 0.90)', cardBorder: 'rgba(2, 132, 199, 0.24)',
+    deskTop: '#dde7f0', deskFront: '#c7d6e4', deskBot: '#aabfd2', deskLip: '#0284c7',
     h1: 'Bei wazi na oda', h2: 'masaa 24 kila siku.',
   },
   {
     id: 'cta', num: '04 / 04', tag: 'ANZA LEO', a: 427, b: 515,
-    dark: true, bgTop: '#051a17', bgBot: '#0d3b32', accent: '#34d399',
-    ink: '#ffffff', muted: '#a7f3d0', cardBg: 'rgba(6, 36, 31, 0.72)', cardBorder: 'rgba(52, 211, 153, 0.42)',
-    deskTop: '#0c2924', deskFront: '#051512', deskLip: '#34d399',
+    dark: false, bgTop: '#f4fdf9', bgBot: '#d1fae5', accent: '#059669',
+    ink: '#064e3b', muted: '#3f6258', cardBg: 'rgba(255, 255, 255, 0.88)', cardBorder: 'rgba(5, 150, 105, 0.26)',
+    deskTop: '#d4ece1', deskFront: '#b9dccd', deskBot: '#99c4b2', deskLip: '#059669',
     h1: 'Usipoteze mauzo,', h2: 'Comment ALTRAWARE!',
   },
 ];
@@ -101,7 +102,7 @@ async function init() {
     }
   }
   await Promise.all(jobs);
-  STAGE3D = create3DStage(glCanvas, LOGO);
+  STAGE3D = await create3DStage(glCanvas, LOGO);
   window.ready = true;
 }
 
@@ -342,15 +343,15 @@ function drawDeskFront(beat, f) {
   const p = clamp(lf / Math.max(1, beat.b - beat.a));
 
   ctx.save();
-  const sh = ctx.createLinearGradient(0, SURFACE_Y - 26, 0, SURFACE_Y + 6);
-  sh.addColorStop(0, 'rgba(0,0,0,0)'); sh.addColorStop(1, 'rgba(0,0,0,0.42)');
-  ctx.fillStyle = sh; ctx.fillRect(0, SURFACE_Y - 26, W, 32);
+  const sh = ctx.createLinearGradient(0, SURFACE_Y - 22, 0, SURFACE_Y + 6);
+  sh.addColorStop(0, 'rgba(15,23,42,0)'); sh.addColorStop(1, 'rgba(15,23,42,0.18)');
+  ctx.fillStyle = sh; ctx.fillRect(0, SURFACE_Y - 22, W, 28);
 
   const apron = ctx.createLinearGradient(0, SURFACE_Y, 0, H);
-  apron.addColorStop(0, beat.deskTop); apron.addColorStop(0.14, beat.deskFront); apron.addColorStop(1, '#04060c');
+  apron.addColorStop(0, beat.deskTop); apron.addColorStop(0.22, beat.deskFront); apron.addColorStop(1, beat.deskBot || '#cbd5e1');
   ctx.fillStyle = apron; ctx.fillRect(0, SURFACE_Y, W, H - SURFACE_Y);
 
-  ctx.fillStyle = 'rgba(255,255,255,0.16)'; ctx.fillRect(0, SURFACE_Y, W, 3);
+  ctx.fillStyle = 'rgba(255,255,255,0.65)'; ctx.fillRect(0, SURFACE_Y, W, 3);
 
   const pulseX = lerp(-160, W + 160, (p * 1.35) % 1);
   const pulse = ctx.createLinearGradient(pulseX - 180, 0, pulseX + 180, 0);

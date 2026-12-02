@@ -1,5 +1,7 @@
-// PBR Three.js 3D Product Stage for "Siri ya Dakika 5: WhatsApp DM vs Altraware 24/7" (17.2s / 516 frames)
+// HDRI + PBR Three.js 3D Product Stage for "Siri ya Dakika 5" (Light Editorial Edition)
+// Uses real Poly Haven CC0 studio_small_09_1k.hdr IBL + brushed aluminum / Gorilla Glass clearcoat PBR maps!
 import * as THREE from './lib/three.module.js';
+import { applyStudioHDRI, makePBRMaterials } from './engine/pbr_studio.js';
 
 const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 const smooth = (a, b, x) => { const t = clamp((x - a) / Math.max(1e-5, b - a)); return t * t * (3 - 2 * t); };
@@ -17,14 +19,14 @@ function makeCanvasTex(w, h, drawFn) {
   return tex;
 }
 
-export function create3DStage(glCanvas, logoImg) {
+export async function create3DStage(glCanvas, logoImg) {
   const W = glCanvas.width, H = glCanvas.height;
   const renderer = new THREE.WebGLRenderer({ canvas: glCanvas, antialias: true, alpha: true, preserveDrawingBuffer: true });
   renderer.setSize(W, H, false);
   renderer.setPixelRatio(1);
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
-  renderer.toneMappingExposure = 1.14;
+  renderer.toneMappingExposure = 1.08;
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 
@@ -32,20 +34,24 @@ export function create3DStage(glCanvas, logoImg) {
   const camera = new THREE.PerspectiveCamera(34, W / H, 0.1, 60);
   camera.position.set(0, 0.30, 5.95);
 
-  const hemi = new THREE.HemisphereLight('#f8fafc', '#1e293b', 1.18); scene.add(hemi);
-  const key = new THREE.DirectionalLight('#ffffff', 2.4); key.position.set(3.8, 5.0, 5.5); key.castShadow = true; key.shadow.mapSize.set(1024, 1024); scene.add(key);
-  const rim = new THREE.DirectionalLight('#38bdf8', 1.7); rim.position.set(-4.4, 2.8, -3.4); scene.add(rim);
-  const fill = new THREE.PointLight('#fbbf24', 1.0, 18); fill.position.set(-3.0, -1.5, 3.8); scene.add(fill);
+  // REAL POLY HAVEN CC0 STUDIO HDRI ENVIRONMENT LIGHTING (softbox reflections on all metals & glass!)
+  await applyStudioHDRI(renderer, scene, './assets/studio_small_09_1k.hdr', 1.15, false);
 
-  const shadowFloor = new THREE.Mesh(new THREE.PlaneGeometry(14, 14), new THREE.ShadowMaterial({ opacity: 0.19 }));
+  const key = new THREE.DirectionalLight('#ffffff', 1.85); key.position.set(3.8, 5.4, 5.2); key.castShadow = true; key.shadow.mapSize.set(1024, 1024); key.shadow.bias = -0.0005; scene.add(key);
+  const rim = new THREE.DirectionalLight('#60a5fa', 1.15); rim.position.set(-4.2, 3.0, -3.2); scene.add(rim);
+
+  const shadowFloor = new THREE.Mesh(new THREE.PlaneGeometry(14, 14), new THREE.ShadowMaterial({ opacity: 0.15 }));
   shadowFloor.rotation.x = -Math.PI / 2; shadowFloor.position.y = -1.35; shadowFloor.receiveShadow = true; scene.add(shadowFloor);
 
-  const matDark = new THREE.MeshStandardMaterial({ color: '#1e293b', metalness: 0.72, roughness: 0.24 });
-  const matSilver = new THREE.MeshStandardMaterial({ color: '#cbd5e1', metalness: 0.82, roughness: 0.20 });
-  const matCobalt = new THREE.MeshStandardMaterial({ color: '#2563eb', metalness: 0.55, roughness: 0.22, emissive: '#0c2766', emissiveIntensity: 0.35 });
-  const matEmerald = new THREE.MeshStandardMaterial({ color: '#10b981', metalness: 0.35, roughness: 0.22, emissive: '#065f46', emissiveIntensity: 0.42 });
-  const matCrimson = new THREE.MeshStandardMaterial({ color: '#ef4444', metalness: 0.25, roughness: 0.26, emissive: '#7f1d1d', emissiveIntensity: 0.45 });
-  const matGold = new THREE.MeshStandardMaterial({ color: '#f59e0b', metalness: 0.78, roughness: 0.22, emissive: '#78350f', emissiveIntensity: 0.24 });
+  // TRUE PBR TEXTURED MATERIALS (brushed aluminum, anodized dark metal, micro-grain satin, clearcoat Gorilla Glass!)
+  const PBR = makePBRMaterials();
+  const matDark = PBR.brushedDark;
+  const matSilver = PBR.brushedSilver;
+  const matCobalt = PBR.satinCobalt;
+  const matEmerald = PBR.satinEmerald;
+  const matCrimson = PBR.satinCrimson;
+  const matGold = PBR.satinGold;
+  const matGlass = PBR.gorillaGlass;
 
   // ==========================================================================
   // BEAT 0 (f0..f191): 3D WHATSAPP SMARTPHONE (5-MIN DELAY) + 3D 70% CUSTOMER DROP GAUGE
@@ -64,6 +70,8 @@ export function create3DStage(glCanvas, logoImg) {
     const waTex = new THREE.CanvasTexture(waCanvas); waTex.colorSpace = THREE.SRGBColorSpace;
     const pScr = new THREE.Mesh(new THREE.PlaneGeometry(1.30, 2.40), new THREE.MeshBasicMaterial({ map: waTex }));
     pScr.position.z = 0.076; phone.add(pScr);
+    const pGlass = new THREE.Mesh(new THREE.PlaneGeometry(1.32, 2.42), matGlass);
+    pGlass.position.z = 0.083; phone.add(pGlass);
 
     // Right side: 3D Vertical Customer Retention Column (10 stacked 3D customer blocks -> 7 fly away red!)
     const gauge = new THREE.Group();
@@ -137,6 +145,8 @@ export function create3DStage(glCanvas, logoImg) {
     });
     const lScr = new THREE.Mesh(new THREE.PlaneGeometry(2.50, 1.54), new THREE.MeshBasicMaterial({ map: webTex }));
     lScr.position.set(0, 0.06, -0.295); lScr.rotation.x = -0.14; laptop.add(lScr);
+    const lGlass = new THREE.Mesh(new THREE.PlaneGeometry(2.52, 1.56), matGlass);
+    lGlass.position.set(0, 0.06, -0.287); lGlass.rotation.x = -0.14; laptop.add(lGlass);
 
     // Floating 3D Altraware orbital medallion on the right
     const orb = new THREE.Group();

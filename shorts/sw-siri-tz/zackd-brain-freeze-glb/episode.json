@@ -1,0 +1,11 @@
+{
+  "title": "ZackD-Swahili-BrainFreeze-RiggedGLB-HDRI-PoC",
+  "niche": "sw-siri-tz",
+  "language": "sw",
+  "tts_engine": "gemini",
+  "gemini_voice": "Kore",
+  "no_music": true,
+  "music_track": "studio/music/en_engineering_investigate.mp3",
+  "music_db": -12.0,
+  "music_drop_at": 4.95
+}
