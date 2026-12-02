@@ -62,19 +62,23 @@ const BEATS = [
 ];
 
 // ============================================================================
-// 10-BEAT NOELLYNE POSE CHOREOGRAPHY — 8 DISTINCT POSES, ZERO CONSECUTIVE REPEATS!
+// 14-BEAT NOELLYNE POSE CHOREOGRAPHY — SEMANTICALLY MATCHED, ZERO CONSECUTIVE REPEATS!
 // ============================================================================
 const POSE_BEATS = [
-  { f: 0,   pose: 'wave',     style: 'wave',  cx: 560, w: 620 }, // Greeting wave!
-  { f: 84,  pose: 'desk',     style: 'none',  cx: 545, w: 615 }, // Calm questioning "hesabu haieleweki?"
-  { f: 146, pose: 'phone',    style: 'none',  cx: 555, w: 625 }, // Holding phone "Mteja anatuma M-Pesa..."
-  { f: 244, pose: 'pray',     style: 'none',  cx: 540, w: 620 }, // Pleading "na stoo inapotea bila kujua!"
-  { f: 305, pose: 'cheer',    style: 'none',  cx: 540, w: 630 }, // Reveal "Ndiyo maana Altraware Technology..."
-  { f: 392, pose: 'point',    style: 'point', cx: 565, w: 610 }, // Animated pointing arm at 3D Faida POS!
-  { f: 523, pose: 'peace',    style: 'none',  cx: 545, w: 615 }, // Counting "mifumo ya biashara,"
-  { f: 567, pose: 'point',    style: 'aim',   cx: 565, w: 610 }, // Aiming arm at 3D Website + Mobile!
-  { f: 655, pose: 'ok',       style: 'none',  cx: 545, w: 620 }, // Confident "Biashara ya kisasa inahitaji..."
-  { f: 738, pose: 'thumbsup', style: 'none',  cx: 540, w: 630 }, // Warm sign-off "Comment ALTRAWARE leo!"
+  { f: 0,   pose: 'wave',     style: 'wave',    cx: 560, w: 620 }, // "Bado unaandika..." (warm greeting wave!)
+  { f: 46,  pose: 'point',    style: 'aim',     cx: 565, w: 612 }, // "...mauzo ya duka lako kwenye daftari," (points at 3D Daftari!)
+  { f: 84,  pose: 'desk',     style: 'none',    cx: 545, w: 618 }, // "halafu jioni hesabu haieleweki?" (puzzled questioning lean!)
+  { f: 146, pose: 'phone',    style: 'none',    cx: 555, w: 625 }, // "Mteja anatuma M-Pesa, unahangaika kuhakiki," (holding phone!)
+  { f: 244, pose: 'pray',     style: 'none',    cx: 540, w: 620 }, // "na stoo inapotea bila kujua!" (stressed/pleading hands!)
+  { f: 305, pose: 'cheer',    style: 'none',    cx: 540, w: 632 }, // "Ndiyo maana Altraware Technology..." (hero reveal!)
+  { f: 354, pose: 'wave',     style: 'present', cx: 558, w: 622 }, // "...tupo hapa." (open-palm warm studio welcome!)
+  { f: 392, pose: 'point',    style: 'point',   cx: 565, w: 612 }, // "Tunakujengea Faida POS..." (pointing up at 3D POS terminal!)
+  { f: 458, pose: 'ok',       style: 'none',    cx: 545, w: 622 }, // "...inayofanya kazi hata bila internet," (confident OK!)
+  { f: 523, pose: 'peace',    style: 'none',    cx: 545, w: 618 }, // "mifumo ya biashara," (counting systems!)
+  { f: 567, pose: 'point',    style: 'aim',     cx: 565, w: 612 }, // "na tovuti za kisasa..." (pointing at 3D laptop & mobile!)
+  { f: 614, pose: 'thumbsup', style: 'none',    cx: 542, w: 625 }, // "...zinazoleta wateja." (customers coming in!)
+  { f: 655, pose: 'desk',     style: 'none',    cx: 545, w: 622 }, // "Biashara ya kisasa inahitaji mfumo imara." (anchor authority!)
+  { f: 738, pose: 'cheer',    style: 'none',    cx: 540, w: 634 }, // "Comment ALTRAWARE leo!" (joyful CTA finale!)
 ];
 
 // Synced Swanglish captions from work/phrases.json (exact Gemini 3.8 timing!)
@@ -365,6 +369,10 @@ function armAngleFor(style, dt, energy) {
   if (style === 'wave') {
     // 3 warm natural greeting swings, then gentle open-palm settle
     return Math.sin(dt * 0.25) * 14 * Math.exp(-Math.max(0, dt - 36) * 0.05);
+  }
+  if (style === 'present') {
+    // Open-palm presenter reveal sweep ("tupo hapa!")
+    return lerp(-14, 6, smooth(0, 22, dt)) + Math.sin(dt * 0.14) * 3.5;
   }
   if (style === 'point') {
     // Upward presentation point + subtle syllable accent

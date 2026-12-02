@@ -113,7 +113,7 @@ def main():
 
     # 1b. Auto-generate measured audio-RMS lip-sync when Noellyne host rig is used
     if (ep_dir / "web" / "assets" / "noellyne").exists() and (TOOLS_DIR / "lip_sync.py").exists():
-        run([sys.executable, str(TOOLS_DIR / "lip_sync.py"), str(voice_path), "--out", str(ep_dir / "web" / "lipsync.json"), "--fps", "30", "--min-hold", "4"], cwd=WORKSPACE_ROOT)
+        run([sys.executable, str(TOOLS_DIR / "lip_sync.py"), str(voice_path), "--out", str(ep_dir / "web" / "lipsync.json"), "--fps", "30", "--min-hold", "2"], cwd=WORKSPACE_ROOT)
 
     # 2. Rebuild web/toon.js if web/toonbase.js + web/roman.js exist
     if (ep_dir / "web" / "toonbase.js").exists() and (ep_dir / "web" / "roman.js").exists():
