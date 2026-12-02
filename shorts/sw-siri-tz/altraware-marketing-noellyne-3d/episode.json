@@ -1,0 +1,12 @@
+{
+  "title": "Altraware-Technology-Marketing-Noellyne-3D",
+  "niche": "sw-siri-tz",
+  "language": "sw",
+  "tts_engine": "gemini",
+  "gemini_model": "gemini-3.8-flash-tts",
+  "gemini_voice": "Kore",
+  "no_music": true,
+  "music_track": "studio/music/sw_eastafrica_groove.mp3",
+  "music_db": -11.0,
+  "music_drop_at": 10.10
+}

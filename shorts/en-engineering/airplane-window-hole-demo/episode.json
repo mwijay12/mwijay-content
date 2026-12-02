@@ -1,0 +1,12 @@
+{
+  "title": "The-Tiny-Airplane-Window-Hole-Demo",
+  "niche": "en-engineering",
+  "language": "en",
+  "kokoro_voice": "am_michael",
+  "voicebox_profile": null,
+  "voicebox_engine": "kokoro",
+  "no_music": true,
+  "music_track": "studio/music/en_engineering_curious.mp3",
+  "music_db": -10.0,
+  "music_drop_at": 7.95
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "text": "Look closely at the bottom of any airplane window, and you will spot a tiny hole.",
+    "s": 0.0,
+    "e": 4.31
+  },
+  {
+    "text": "Most passengers think it is a flaw.",
+    "s": 4.868,
+    "e": 6.667
+  },
+  {
+    "text": "It is actually keeping the window from exploding at thirty thousand feet.",
+    "s": 7.177,
+    "e": 10.745
+  },
+  {
+    "text": "You see,",
+    "s": 11.375,
+    "e": 11.855
+  },
+  {
+    "text": "an airplane window is not one piece of glass.",
+    "s": 12.201,
+    "e": 14.829
+  },
+  {
+    "text": "It is three separate acrylic panes.",
+    "s": 15.262,
+    "e": 17.464
+  },
+  {
+    "text": "The inner pane is just a scratch guard.",
+    "s": 17.909,
+    "e": 20.091
+  },
+  {
+    "text": "The outer pane takes all the crushing cabin pressure.",
+    "s": 20.595,
+    "e": 23.467
+  },
+  {
+    "text": "And that tiny hole in the middle pane acts as a bleed valve,",
+    "s": 24.514,
+    "e": 28.118
+  },
+  {
+    "text": "letting cabin air equalize the pressure while stopping frost from fogging your view.",
+    "s": 28.578,
+    "e": 33.292
+  },
+  {
+    "text": "Plug it,",
+    "s": 34.058,
+    "e": 34.448
+  },
+  {
+    "text": "and stress builds where it was never meant to go\u2014turning your window into a ticking pressure bomb.",
+    "s": 34.951,
+    "e": 40.394
+  }
+]

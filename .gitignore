@@ -1,0 +1,33 @@
+# Ignore large binary archives, raw renders, and local-only folders
+*.zip
+drive-download-*/
+vendor_skills/
+work_ref/
+shorts/*.mp4
+shorts/_smoke_test/
+shorts/**/frames/
+shorts/**/stills/f*.jpg
+shorts/**/out/*.mp4
+shorts/**/mix_raw.wav
+shorts/**/mix.wav
+shorts/**/music.wav
+shorts/**/sfx.wav
+shorts/**/voice.mp3
+shorts/**/work/*.wav
+shorts/**/work/*.mp3
+
+# Keep lookcheck & QA contact sheets so Arena.ai / reviewers can inspect renders!
+!shorts/**/stills/lookcheck*.jpg
+!shorts/**/out/qa_sheet.jpg
+
+# Node / Python caches
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
+Thumbs.db
+
+# Avoid duplicating studio/assets inside individual episodes
+shorts/**/web/assets/noellyne/

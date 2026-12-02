@@ -1,0 +1,12 @@
+{
+  "title": "Altraware-Noellyne-3D-MPesa-Check-Demo",
+  "niche": "sw-siri-tz",
+  "language": "en",
+  "kokoro_voice": "af_bella",
+  "voicebox_profile": "Noellyne",
+  "voicebox_engine": "kokoro",
+  "no_music": true,
+  "music_track": "studio/music/sw_eastafrica_groove.mp3",
+  "music_db": -10.5,
+  "music_drop_at": 6.2
+}
