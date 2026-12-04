@@ -1,0 +1,18 @@
+<!doctype html>
+<html><head><meta charset='utf-8'>
+<style>
+html,body{margin:0;background:#0b0d18;overflow:hidden}
+#wrap{position:relative;width:1080px;height:1920px;margin:0 auto;overflow:hidden}
+canvas{display:block;width:1080px;height:1920px}
+#cap{position:absolute;left:52px;width:976px;bottom:150px;text-align:center;
+  font:900 62px/1.14 'Arial Black','Segoe UI Black',sans-serif;color:#fff;
+  -webkit-text-stroke:13px #14161B;paint-order:stroke fill;letter-spacing:.5px;
+  text-shadow:0 10px 0 rgba(20,22,27,.25)}
+#cap span{display:inline-block;margin:0 8px}
+#cap b{color:#FFD23F}
+#tag{position:absolute;left:0;right:0;top:96px;text-align:center;
+  font:800 34px/1 'Arial Black',sans-serif;color:#14161B;letter-spacing:3px;opacity:.55}
+</style></head>
+<body><div id='wrap'><canvas id='cv' width='1080' height='1920'></canvas>
+<div id='tag'>ALTRAWARE</div><div id='cap'></div></div>
+<script type='module' src='./anim.js'></script></body></html>
