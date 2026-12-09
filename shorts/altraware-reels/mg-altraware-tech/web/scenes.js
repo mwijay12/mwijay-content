@@ -33,6 +33,7 @@ function s01(c, f, lt, dur) {
     { x: 240, y: 1560, r: 720, c1: 'rgba(58,224,208,.10)', c2: 'rgba(6,10,22,0)', sp: .18, dx: 40, dy: 30 },
   ], lt);
 
+  still(c, 'studio', { alpha: .62, mode: 'screen', scale: 1.14, dy: -30, blur: 2, sat: .9 });
   film(c, lt, { mode: 'screen', scale: 1.08 + .05 * (lt / dur), alpha: .92, sat: 1.05, dy: -20 });
 
   c.save();
@@ -314,6 +315,12 @@ function s05(c, f, lt, dur) {
   g.addColorStop(0, '#FAF6EA'); g.addColorStop(1, '#F2ECDD');
   c.fillStyle = g; c.fillRect(0, 0, W, H);
 
+  still(c, 'cream', { alpha: .5, scale: 1.1 + lt * .004, dy: 20, blur: 2 });
+  c.save();
+  c.fillStyle = 'rgba(250,246,234,.6)';
+  c.fillRect(0, 0, W, H);
+  c.restore();
+
   // clutter that gets pushed away
   const junk = [
     [250, 700, 150, 54, -14], [700, 660, 190, 54, 10], [420, 760, 210, 54, -6],
@@ -361,6 +368,7 @@ function s06(c, f, lt, dur) {
     { x: 540, y: 1000, r: 1000, c1: 'rgba(59,72,196,.32)', c2: 'rgba(6,10,22,0)', sp: .2, dx: 40, dy: 30 },
   ], lt);
 
+  still(c, 'mesh', { alpha: .50, mode: 'screen', scale: 1.22 + lt * .004, dy: 150, blur: 2.5, sat: 1.05 });
   still(c, 'liquid', { alpha: .5, mode: 'screen', scale: 1.1 + lt * .006, dy: 260, blur: 1.5, sat: .9 });
   c.save();
   c.globalCompositeOperation = 'multiply';

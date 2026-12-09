@@ -21,8 +21,15 @@ Saved 2026-05 (source of truth for every Altraware piece we cut).
   gradient so type stays above 4.5:1.
 - Product objects are **real photographs cut out with rembg** (`isnet-general-use`, alpha matting),
   drawn with `cut(c, key, cx, cy, h, {rot, shadow})` so they cast a contact shadow.
-- Current assets: `arch.jpg` (glass arches), `liquid.jpg` (chrome waves + lime specular),
-  `phone.png`, `card.png`, `logo*.png`.
+- Current assets, all free Nano Banana 2.1 plates (Flow image mode = 0 credits, generate freely):
+  `arch.jpg` glass arches · `liquid.jpg` chrome waves + lime specular · `studio.jpg` navy beam + haze ·
+  `mesh.jpg` lime/navy satin ribbon · `cream.jpg` cream studio gradient · `glass.jpg` frosted slab (reserve);
+  cutouts `phone.png`, `card.png`; identity `logo*.png`.
+
+## Fonts (offline-safe)
+- Self-hosted in `web/assets/fonts/` (Sora 700/800, Inter 400–700, JetBrains Mono 500 + `fonts.css`).
+- `anim.js` awaits explicit `document.fonts.load(...)` before `window.ready`. Headless Chromium does
+  not fetch fonts lazily for canvas, and a missing face silently falls back to a serif — this bit us once.
 
 ## Audio
 - Music bed: Treblo "Advertisement" (2:23), 24.6 s cut from 92.0 s (the biggest drop),

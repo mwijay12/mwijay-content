@@ -67,7 +67,8 @@ for (let n = 1; n <= 192; n++) {
   im.src = './assets/silk/f' + String(n).padStart(3, '0') + '.jpg';
 }
 
-const stillSrc = { arch: 'arch.jpg', liquid: 'liquid.jpg', phone: 'phone.png', card: 'card.png', logo: 'logo.png', logo_white: 'logo_white.png', logo_lime: 'logo_lime.png' };
+const stillSrc = { arch: 'arch.jpg', liquid: 'liquid.jpg', phone: 'phone.png', card: 'card.png', logo: 'logo.png', logo_white: 'logo_white.png', logo_lime: 'logo_lime.png',
+  cream: 'cream.jpg', studio: 'studio.jpg', mesh: 'mesh.jpg', glass: 'glass.jpg' };
 const stills = {};
 const stillLoads = Object.entries(stillSrc).map(([k, f]) => new Promise(res => {
   const im = new Image();
@@ -79,7 +80,15 @@ const stillLoads = Object.entries(stillSrc).map(([k, f]) => new Promise(res => {
 Promise.all([
   Promise.all(loads),
   Promise.all(stillLoads),
-  document.fonts ? document.fonts.ready : Promise.resolve(),
+  (async () => {
+    if (!document.fonts) return;
+    await Promise.all([
+      document.fonts.load('700 92px Sora'), document.fonts.load('600 40px Sora'),
+      document.fonts.load('500 42px Inter'), document.fonts.load('400 28px Inter'),
+      document.fonts.load('500 22px "JetBrains Mono"'),
+    ]).catch(() => {});
+    await document.fonts.ready;
+  })(),
 ]).then(() => {
   loadFilm(imgs);
   loadStills(stills);
