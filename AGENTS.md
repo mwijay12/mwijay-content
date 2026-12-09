@@ -33,3 +33,15 @@ This repository (`mwijay12/mwijay-content`) is a self-contained, code-driven 3D/
 - `studio/tools/finish_video.py`: Loudness normalization (`-14 LUFS`), H.264 CRF 17 `1080×1920` 30fps encode, freeze/black QA, and `out/qa_sheet.jpg`.
 - `studio/music/`: Curated real royalty-free music tracks mapped to our 3 niches (`studio/music/README.md`).
 - `studio/sfx/`: Reusable 48kHz studio SFX primitives (`whoosh`, `blueprint_ping`, `impact_thunk`, `twist_bass_sting`, `glass_shatter`, `ui_pop`).
+
+## Altraware brand facts (read before any Altraware piece)
+- Official domain: **altra.tanzaniareach.com** — never `altraware.com`, we do not own it.
+- Logo: `shorts/altraware-reels/mg-altraware-tech/web/assets/img/logo.png` (+ `logo_white`, `logo_lime`);
+  mark in the header, big mark above the end-card wordmark.
+- Full notes: `shorts/altraware-reels/mg-altraware-tech/BRAND.md`.
+
+## Storage policy (important)
+Keep **only final MP4s + source code**. After every render run the episode's `cleanup.ps1`
+(frames, decoded TTS wavs, downloaded SFX, plate drafts, preview folders) — a 24 s short
+costs ~340 MB of intermediates and ~13 MB of finished file. Deliveries go to
+`C:\Users\MWIJAY TECH\Desktop\ALTRAWARE-VIDEOS\NN-<title>.mp4` with a `NN-QA-sheet.jpg`.

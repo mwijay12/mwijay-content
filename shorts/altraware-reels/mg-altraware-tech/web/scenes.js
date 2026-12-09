@@ -7,7 +7,8 @@ const TOTAL_T = 24.6;
 
 function chrome(c, i, t, dark) {
   const col = dark ? C.white : C.ink;
-  eyebrow(c, 'Altraware', 84, 128, col, dark ? .55 : .5, 22);
+  cut(c, dark ? 'logo_white' : 'logo', 108, 128, 46, { alpha: dark ? .62 : .88 });
+  eyebrow(c, 'Altraware', 150, 128, col, dark ? .55 : .5, 22);
   text(c, String(i).padStart(2, '0') + ' / 06', 996, 128, {
     size: 22, weight: 500, family: F.mono, color: col, alpha: dark ? .42 : .42, align: 'right', spacing: '3px',
   });
@@ -160,7 +161,7 @@ function s03(c, f, lt, dur) {
   ], 540, 566, 82, 98, lt, { delay: .14, stagger: .07, dur: .52, rise: 56 });
 
   const cards = [
-    { x: 286, y: 900, w: 440, h: 268, t: 'Tovuti', s: 'altraware.com' },
+    { x: 286, y: 900, w: 440, h: 268, t: 'Tovuti', s: 'altra.tanzaniareach.com' },
     { x: 540, y: 1286, w: 500, h: 268, t: 'Data', s: 'Ripoti za wakati' },
   ];
   cards.forEach((cd, i) => {
@@ -180,7 +181,7 @@ function s03(c, f, lt, dur) {
       size: 34, weight: 700, family: F.head, color: C.white, align: 'left',
     });
     text(c, cd.s, -cd.w / 2 + 30, -cd.h / 2 + 112, {
-      size: 24, weight: 500, family: F.mono, color: 'rgba(255,255,255,.66)', align: 'left',
+      size: cd.s.length > 16 ? 20 : 24, weight: 500, family: F.mono, color: 'rgba(255,255,255,.66)', align: 'left',
     });
     for (let k = 0; k < 3; k++) {
       const bw = cd.w * (0.66 - k * 0.13);
@@ -372,11 +373,20 @@ function s06(c, f, lt, dur) {
   vignette(c, .50);
   glow(c, 540, 820, 620, 'rgba(201,242,78,ALPHA)', .09);
 
+  const lp = clamp((lt - .18) / .6);
+  if (lp > 0) {
+    const e = ease.outBack(lp);
+    c.save();
+    c.globalAlpha = Math.min(1, lp * 2);
+    cut(c, 'logo_white', 540, 700 + (1 - e) * 26, 132 * (.9 + .1 * e), { alpha: .95 });
+    c.restore();
+  }
+
   const word = 'ALTRAWARE';
   const size = 92, track = '10px';
   const full = measure(c, word, { size, weight: 800, family: F.head, spacing: track });
   let x = 540 - full / 2;
-  const baseY = 900;
+  const baseY = 884;
   word.split('').forEach((ch, i) => {
     const w = measure(c, ch, { size, weight: 800, family: F.head });
     const p = clamp((lt - .3 - i * .045) / .5);
@@ -398,7 +408,7 @@ function s06(c, f, lt, dur) {
   const pp = clamp((lt - 1.15) / .6);
   if (pp > 0) {
     const e = ease.outBack(pp);
-    const pw = 486, ph = 96, py = 1122;
+    const pw = 620, ph = 96, py = 1112;
     c.save();
     c.globalAlpha = Math.min(1, pp * 2);
     c.translate(540, py);
@@ -406,7 +416,7 @@ function s06(c, f, lt, dur) {
     c.shadowColor = 'rgba(201,242,78,.30)'; c.shadowBlur = 50; c.shadowOffsetY = 18;
     box(c, -pw / 2, -ph / 2, pw, ph, ph / 2, C.lime, null, 0);
     c.shadowColor = 'rgba(0,0,0,0)'; c.shadowBlur = 0; c.shadowOffsetY = 0;
-    text(c, 'altraware.com', 0, 13, { size: 36, weight: 600, family: F.body, color: C.ink });
+    text(c, 'altra.tanzaniareach.com', 0, 13, { size: 32, weight: 600, family: F.body, color: C.ink });
     c.restore();
   }
 
