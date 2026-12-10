@@ -1,0 +1,276 @@
+{
+ "duration": 49.868292,
+ "frames30": 1496,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   1.008979
+  ],
+  [
+   1.346187,
+   3.552396
+  ],
+  [
+   4.024229,
+   5.586062
+  ],
+  [
+   5.771896,
+   6.912354
+  ],
+  [
+   7.303354,
+   9.191417
+  ],
+  [
+   9.316542,
+   9.451229
+  ],
+  [
+   9.656833,
+   10.872604
+  ],
+  [
+   11.425062,
+   14.639875
+  ],
+  [
+   14.934333,
+   15.973604
+  ],
+  [
+   16.314687,
+   16.500125
+  ],
+  [
+   16.625146,
+   18.18025
+  ],
+  [
+   18.322646,
+   18.891229
+  ],
+  [
+   19.189812,
+   20.171667
+  ],
+  [
+   20.483104,
+   20.658271
+  ],
+  [
+   20.83475,
+   22.469958
+  ],
+  [
+   22.662312,
+   24.196083
+  ],
+  [
+   24.445312,
+   24.554146
+  ],
+  [
+   24.769646,
+   25.701333
+  ],
+  [
+   25.90575,
+   26.568396
+  ],
+  [
+   26.904375,
+   28.067625
+  ],
+  [
+   28.818583,
+   30.05825
+  ],
+  [
+   30.463313,
+   31.921333
+  ],
+  [
+   32.088667,
+   33.826583
+  ],
+  [
+   34.147521,
+   35.602688
+  ],
+  [
+   35.754292,
+   37.428125
+  ],
+  [
+   38.059521,
+   38.765604
+  ],
+  [
+   38.903417,
+   41.016625
+  ],
+  [
+   41.537542,
+   42.665771
+  ],
+  [
+   42.8355,
+   43.69
+  ],
+  [
+   44.421458,
+   44.544792
+  ],
+  [
+   44.705354,
+   47.593167
+  ],
+  [
+   47.719562,
+   48.3375
+  ],
+  [
+   48.671792,
+   49.868292
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "message in a kudya,",
+   "s": 0.0,
+   "e": 0.94
+  },
+  {
+   "text": "ume pokja shilin gi lakki mojian anusu,",
+   "s": 1.2,
+   "e": 3.52
+  },
+  {
+   "text": "ume tejana se ma me shalipa ana takabe bem zigu,",
+   "s": 4.02,
+   "e": 6.88
+  },
+  {
+   "text": "subi ri use kimbi e,",
+   "s": 7.24,
+   "e": 9.04
+  },
+  {
+   "text": "angali ajina lam tumaji,",
+   "s": 9.42,
+   "e": 10.72
+  },
+  {
+   "text": "kam una una nambaya kawidah,",
+   "s": 11.08,
+   "e": 12.84
+  },
+  {
+   "text": "ina yansa nasi furi saba,",
+   "s": 13.06,
+   "e": 14.6
+  },
+  {
+   "text": "hiyon i feki,",
+   "s": 15.0,
+   "e": 15.72
+  },
+  {
+   "text": "empe se hahlicio tumi ajina empe se,",
+   "s": 16.66,
+   "e": 18.74
+  },
+  {
+   "text": "na nambaya mo amala.",
+   "s": 19.14,
+   "e": 20.04
+  },
+  {
+   "text": "Message effect,",
+   "s": 20.58,
+   "e": 21.22
+  },
+  {
+   "text": "you tege nezoko program,",
+   "s": 21.22,
+   "e": 22.28
+  },
+  {
+   "text": "kosabobu ana yo ayo una raka,",
+   "s": 22.62,
+   "e": 24.04
+  },
+  {
+   "text": "uki toam zigu pe se hahippo,",
+   "s": 24.68,
+   "e": 26.58
+  },
+  {
+   "text": "nasa reina baki kwako.",
+   "s": 26.86,
+   "e": 27.92
+  },
+  {
+   "text": "Siri aus salamani mojia,",
+   "s": 28.71,
+   "e": 30.06
+  },
+  {
+   "text": "use amini sms,",
+   "s": 30.34,
+   "e": 31.6
+  },
+  {
+   "text": "hahikki kon ese mea kon muy nieve,",
+   "s": 32.2,
+   "e": 33.76
+  },
+  {
+   "text": "fengo aapia empe se,",
+   "s": 34.2,
+   "e": 35.26
+  },
+  {
+   "text": "aapiga nambaya kwangali a saliyo,",
+   "s": 35.76,
+   "e": 37.42
+  },
+  {
+   "text": "empe se hahlicio tumi a message kukon ba pi nie kow,",
+   "s": 37.92,
+   "e": 40.88
+  },
+  {
+   "text": "kamap se hahayon ekani,",
+   "s": 41.3,
+   "e": 42.52
+  },
+  {
+   "text": "me tejas ubi ri.",
+   "s": 42.88,
+   "e": 43.66
+  },
+  {
+   "text": "Faidah pos,",
+   "s": 44.66,
+   "e": 45.42
+  },
+  {
+   "text": "ina kusaidia kotibitia malipo,",
+   "s": 45.86,
+   "e": 47.56
+  },
+  {
+   "text": "papo apo,",
+   "s": 47.72,
+   "e": 48.32
+  },
+  {
+   "text": "duka lakolikua salamma.",
+   "s": 48.78,
+   "e": 49.78
+  }
+ ]
+}

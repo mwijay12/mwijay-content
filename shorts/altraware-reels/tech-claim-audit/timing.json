@@ -1,0 +1,116 @@
+{
+ "fps": 30,
+ "total": 1295,
+ "beats": [
+  {
+   "a": 0,
+   "b": 165
+  },
+  {
+   "a": 166,
+   "b": 304
+  },
+  {
+   "a": 305,
+   "b": 508
+  },
+  {
+   "a": 509,
+   "b": 746
+  },
+  {
+   "a": 747,
+   "b": 1042
+  },
+  {
+   "a": 1043,
+   "b": 1156
+  },
+  {
+   "a": 1157,
+   "b": 1294
+  }
+ ],
+ "captions": [
+  {
+   "a": 7,
+   "b": 110,
+   "text": "Kila tech page ilikwambia AI inaandika robo ya code ya Google."
+  },
+  {
+   "a": 111,
+   "b": 162,
+   "text": "Hakuna aliyekuonyesha footnote."
+  },
+  {
+   "a": 170,
+   "b": 187,
+   "text": "Ni kweli."
+  },
+  {
+   "a": 188,
+   "b": 300,
+   "text": "Pichai mwenyewe kwenye Q3 2024 earnings call alisema hivyo."
+  },
+  {
+   "a": 309,
+   "b": 383,
+   "text": "Lakini sentensi haikuishia hapo."
+  },
+  {
+   "a": 384,
+   "b": 504,
+   "text": "Aliongeza: then reviewed and accepted by engineers."
+  },
+  {
+   "a": 513,
+   "b": 561,
+   "text": "Upande wa pili."
+  },
+  {
+   "a": 562,
+   "b": 651,
+   "text": "Stack Overflow survey, 2025."
+  },
+  {
+   "a": 652,
+   "b": 742,
+   "text": "Watu 49,000 kutoka nchi 177."
+  },
+  {
+   "a": 751,
+   "b": 837,
+   "text": "Asilimia 84 wanatumia AI kazini."
+  },
+  {
+   "a": 838,
+   "b": 938,
+   "text": "Lakini wanaoiamini ni asilimia 29 tu."
+  },
+  {
+   "a": 939,
+   "b": 1038,
+   "text": "Na asilimia 46 wanaichukulia mashaka."
+  },
+  {
+   "a": 1047,
+   "b": 1107,
+   "text": "Kwahiyo research sio kuquote namba."
+  },
+  {
+   "a": 1108,
+   "b": 1152,
+   "text": "Ni kuuliza maswali matatu."
+  },
+  {
+   "a": 1161,
+   "b": 1237,
+   "text": "Comment RESEARCH, nitakutumia source list yote."
+  },
+  {
+   "a": 1238,
+   "b": 1278,
+   "text": "Kila link, moja kwa moja."
+  }
+ ]
+}

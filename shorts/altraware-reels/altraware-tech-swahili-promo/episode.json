@@ -1,0 +1,16 @@
+{
+  "title": "Altraware-Tech-Swahili-Promo",
+  "track": "altraware-business-reel",
+  "language": "sw",
+  "style": "pinterest-editorial-saas-promo",
+  "tts_engine": "gemini",
+  "gemini_voice": "Kore",
+  "voicebox_profile": null,
+  "no_music": false,
+  "music_track": "studio/music/sw_eastafrica_groove.mp3",
+  "music_db": -12.0,
+  "music_drop_at": null,
+  "fps": 30,
+  "frames": 1057,
+  "notes": "Pinterest-inspired 7-beat Swahili brand promo: light editorial gradients, bold type, floating UI cards, dark CTA end card. No host. Line-by-line Gemini voice with measured beat boundaries; deterministic 1080x1920 canvas renderer."
+}

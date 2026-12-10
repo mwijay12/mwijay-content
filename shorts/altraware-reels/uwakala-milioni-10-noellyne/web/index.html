@@ -1,0 +1,55 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+html,body{margin:0;background:#000;overflow:hidden}
+canvas{display:block}
+#panel{position:absolute;left:100px;top:92px;width:880px;box-sizing:border-box;
+ padding:26px 32px 28px;border-radius:28px;
+ background:linear-gradient(158deg,rgba(13,27,48,.97),rgba(5,12,24,.985));
+ border:3px solid #38bdf8;
+ box-shadow:0 30px 80px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.10);
+ opacity:0;will-change:opacity}
+#panel.on{opacity:1}
+#cap{position:absolute;left:64px;width:952px;bottom:148px;box-sizing:border-box;
+ padding:20px 30px;border-radius:24px;
+ background:linear-gradient(180deg,rgba(252,247,238,.98),rgba(247,236,218,.98));
+ border:3px solid #e07a5f;box-shadow:0 24px 60px rgba(0,0,0,.48),0 6px 0 rgba(0,0,0,.10);
+ font:900 40px/1.20 'Arial Black','Segoe UI',sans-serif;color:#1c1917;text-align:center;
+ letter-spacing:.005em;opacity:0;text-wrap:balance}
+#cap.on{opacity:1}
+#cap b{color:#b4530a}
+.ph{display:flex;align-items:baseline;justify-content:space-between;gap:18px;
+ border-bottom:2px solid rgba(148,163,184,.22);padding-bottom:14px;margin-bottom:18px}
+.ph .t{font:900 34px/1.05 'Arial Black','Segoe UI',sans-serif;letter-spacing:.02em;color:#e8f1fb;text-transform:uppercase}
+.ph .r{font:700 16px 'Consolas',monospace;letter-spacing:.16em;color:#7f9bc0;text-transform:uppercase;white-space:nowrap}
+.bl{font:700 17px 'Consolas',monospace;letter-spacing:.2em;color:#7f9bc0;text-transform:uppercase}
+.big{font:900 84px/1 'Arial Black','Segoe UI',sans-serif;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.sub{font:700 23px 'Consolas',monospace;color:#9fb3cc}
+.foot{margin-top:16px;padding:14px 18px;border-radius:14px;background:rgba(15,41,66,.85);
+ font:700 22px/1.35 'Consolas',monospace;color:#cbd5e1}
+.track{position:relative;height:20px;border-radius:10px;background:rgba(255,255,255,.08);overflow:hidden}
+.fill{position:absolute;left:0;top:0;bottom:0;border-radius:10px}
+.cols{display:flex;gap:18px}
+.col{flex:1;border-radius:18px;padding:16px 18px;background:rgba(255,255,255,.045);border:2px solid}
+.col .n{font:900 30px 'Arial Black',sans-serif;letter-spacing:.02em}
+.col .m{font:700 17px 'Consolas',monospace;color:#94a3b8;margin:2px 0 12px}
+.row{display:flex;align-items:center;gap:14px;margin:13px 0}
+.row .k{width:150px;flex:none;font:900 22px 'Arial Black',sans-serif;letter-spacing:.04em}
+.row .v{width:200px;flex:none;text-align:right;font:900 28px 'Consolas',monospace;font-variant-numeric:tabular-nums}
+.row .b{flex:1;position:relative;height:34px;border-radius:12px;background:rgba(255,255,255,.07);overflow:hidden}
+.row .b i{position:absolute;left:0;top:0;bottom:0;border-radius:12px}
+.chips{display:flex;gap:12px;margin-top:16px}
+.chip{flex:1;text-align:center;padding:13px 0;border-radius:12px;font:900 20px 'Arial Black',sans-serif;letter-spacing:.08em;color:#07121f}
+#ring{position:relative;height:300px;margin-top:2px}
+#ring .node{position:absolute;width:190px;text-align:center;transform:translate(-50%,-50%)}
+#ring .node b{display:inline-block;padding:12px 16px;border-radius:14px;font:900 18px 'Arial Black',sans-serif;color:#07121f}
+#ring .node span{display:block;margin-top:6px;font:700 15px 'Consolas',monospace;color:#9fb3cc}
+#ring .dot{position:absolute;width:14px;height:14px;border-radius:50%;background:#fef08a;
+ box-shadow:0 0 18px #fef08a;transform:translate(-50%,-50%)}
+</style>
+</head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<div id="panel"></div>
+<div id="cap"></div>
+<script>window.addEventListener('error',e=>{window.err=String(e.message);console.log('ERR '+e.message)});</script>
+<script type="module" src="main.js"></script></body>
+</html>

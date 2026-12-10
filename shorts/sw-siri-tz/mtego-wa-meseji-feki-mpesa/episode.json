@@ -1,0 +1,12 @@
+{
+  "title": "Mtego-Wa-Meseji-Feki-MPesa",
+  "niche": "sw-siri-tz",
+  "language": "sw",
+  "tts_engine": "gemini",
+  "gemini_voice": "Kore",
+  "gemini_style": "Speak in warm, urgent, natural Tanzanian Swahili like a street-smart radio host telling a true story from a Dar es Salaam shop. Clear pause at the exclamation mark.",
+  "no_music": true,
+  "music_track": "studio/music/sw_eastafrica_groove.mp3",
+  "music_db": -11.0,
+  "music_drop_at": 30.0
+}

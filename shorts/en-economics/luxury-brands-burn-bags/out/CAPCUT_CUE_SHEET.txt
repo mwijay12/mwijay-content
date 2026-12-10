@@ -1,0 +1,54 @@
+THE BAGS THEY BURN TO KEEP EXPENSIVE - CapCut cue sheet
+Video: 1080x1920, 30 fps, 305 frames, 10.167 s
+
+FILES IN THIS FOLDER
+  The-Bags-They-Burn-To-Keep-Expensive-VO.mp4      video + voiceover only (use this to edit)
+  The-Bags-They-Burn-To-Keep-Expensive-SILENT.mp4  video only, no audio at all
+  voiceover_clean.wav                              48 kHz voice track (24-bit)
+  voiceover_clean.mp3                              192 kbps voice track
+  The-Bags-They-Burn-To-Keep-Expensive-OLD-synth-audio.mp4   old cut with synth music + SFX (do not use)
+
+SHOT CUTS (place your transitions here)
+  0.000 s  f0    boutique hook starts
+  2.900 s  f87   cut to blueprint vault
+  5.933 s  f178  cut to incinerator
+  8.667 s  f260  cut to BANNED stamp (music drop point)
+
+BEAT GRID (30 fps, frame = second x 30)
+  time      frame   event on screen
+  0.000     0       bag on plinth, camera creeping
+  0.633     19      $2,000 RETAIL tag swings in
+  1.920     57      'unsold,' - bag holds still
+  2.900     87      blueprint mode, cyan flip
+  3.367     101     first spec ring / scan ping
+  4.633     139     COST $180 tag lands
+  5.133     154     UNSOLD = $0 tag lands
+  5.933     178     furnace lit, red room
+  6.333     190     burning bag drops past the grate
+  7.133     214     DESTROYED counter climbing
+  8.667     260     BANNED stamp hits (hard cut)
+  9.033     271     subtitle pill 'MADE ILLEGAL' settles
+  9.967     299     last frame of voice
+  10.167    305     end
+
+SUGGESTED SFX SLOTS (what the old synth track was trying to do)
+  0.63   soft shimmer / jewelry chime
+  1.92   single wood tick
+  2.58   short riser into the cut
+  2.90   whoosh + sonar ping (blueprint)
+  3.37   second ping
+  4.63   low boom (cost reveal)
+  5.13   ping (unsold = 0)
+  5.87   whip whoosh
+  5.93   fire ignition + sub drop
+  6.33   heavy thud (bag hits flame)
+  7.13   fire crackle bed 7.1 - 8.4
+  8.60   riser, then CUT ALL AUDIO
+  8.67   stamp slam + sub bass sting
+  9.03   second slam / metal ring
+  9.42   low tail out
+
+AUDIO LEVELS
+  Voice sits at -14.7 LUFS integrated, -1.5 dBTP.
+  Keep music under the voice around -10 to -12 dB relative,
+  drop music to zero at 8.60 s and bring back only at the end if you want a tag.

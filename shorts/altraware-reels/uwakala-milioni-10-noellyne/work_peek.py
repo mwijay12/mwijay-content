@@ -1,0 +1,2 @@
+d=open(r"C:\Users\MWIJAY TECH\Desktop\AltrawareVoice\video generation\shorts\altraware-reels\uwakala-milioni-10-noellyne\web\main.js","rb").read().split(b"\n")
+for i in range(576,584): print(i+1, repr(d[i]))

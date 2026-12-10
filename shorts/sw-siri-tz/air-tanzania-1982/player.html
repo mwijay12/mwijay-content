@@ -1,0 +1,22 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>
+html,body{margin:0;background:transparent;font-family:var(--font-sans,system-ui)}
+.wrap{display:flex;gap:18px;align-items:flex-start;flex-wrap:wrap}
+video{width:320px;border-radius:var(--radius,14px);background:#0b1020;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.meta{color:var(--foreground,#111);max-width:380px}
+h1{font-size:17px;margin:0 0 6px}
+p{margin:0 0 8px;font-size:13px;color:var(--muted-foreground,#555);line-height:1.45}
+code{font-size:12px}
+</style></head><body>
+<div class="wrap">
+<video id="v" src="file:///C:/Users/MWIJAY TECH/Desktop/AltrawareVoice/video generation/shorts/sw-siri-tz/air-tanzania-1982/out/Air-Tanzania-1982.mp4" controls playsinline preload="metadata"></video>
+<div class="meta">
+<h1>Siri ya 1982 — Uteaji wa Ndege ya Air Tanzania</h1>
+<p>84.5 s · 1080×1920 · 30 fps · −14.0 LUFS</p>
+<p id="st">loading…</p>
+</div></div>
+<script>
+const v=document.getElementById('v'), st=document.getElementById('st');
+v.addEventListener('loadedmetadata',()=>{st.textContent='ready · '+v.duration.toFixed(1)+'s · '+v.videoWidth+'x'+v.videoHeight;});
+v.addEventListener('error',()=>{st.textContent='local playback blocked in preview (use the mp4 path)';});
+</script></body></html>

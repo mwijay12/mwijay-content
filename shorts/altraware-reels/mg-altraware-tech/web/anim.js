@@ -68,7 +68,9 @@ for (let n = 1; n <= 192; n++) {
 }
 
 const stillSrc = { arch: 'arch.jpg', liquid: 'liquid.jpg', phone: 'phone.png', card: 'card.png', logo: 'logo.png', logo_white: 'logo_white.png', logo_lime: 'logo_lime.png',
-  cream: 'cream.jpg', studio: 'studio.jpg', mesh: 'mesh.jpg', glass: 'glass.jpg' };
+  cream: 'cream.jpg', studio: 'studio.jpg', mesh: 'mesh.jpg', glass: 'glass.jpg',
+  disorder: 'disorder.jpg', phone_crack: 'phone_crack.jpg', ledger: 'ledger.jpg',
+  s_papers: 'sprites/s_papers.png', s_calc: 'sprites/s_calc.png', s_book: 'sprites/s_book.png', s_pencil: 'sprites/s_pencil.png' };
 const stills = {};
 const stillLoads = Object.entries(stillSrc).map(([k, f]) => new Promise(res => {
   const im = new Image();

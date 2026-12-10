@@ -1,0 +1,14 @@
+{
+  "title": "The-Footnote-Noellyne",
+  "track": "altraware-business-reel",
+  "language": "sw",
+  "tts_engine": "gemini",
+  "gemini_voice": "Kore",
+  "voicebox_profile": null,
+  "no_music": false,
+  "music_track": "studio/music/en_engineering_investigate.mp3",
+  "music_db": -17,
+  "music_drop_at": null,
+  "series": "Altraware tech-content research",
+  "notes": "Noellyne host reel, Swanglish, Track B editorial. Seven beats: the claim everyone quoted, the real sentence, the footnote that gets cut, the counter-evidence survey, the adoption-vs-trust gap, a 3-question test, and the source-list handoff. Voice built line-by-line so every beat boundary is measured, not guessed."
+}

@@ -1,0 +1,157 @@
+[
+ {
+  "title": "Mtego wa Mikopo ya Haraka",
+  "segments": [
+   {
+    "id": "hook",
+    "script": "Unajua ile mikopo ya mtandaoni inayokupa hela dakika moja? Jua kuwa kukurupuka kuchukua mkopo huo kunaweza kukufanya uwe mtumwa wa riba mwaka mzima.",
+    "screen": "MIKOPO YA HARAKA NI MTEGO"
+   },
+   {
+    "id": "fact1",
+    "script": "Watu wengi wanaingia kwenye deni kwa sababu ya haraka ya kutatua shida ndogo, bila kuangalia riba inayozidi kukua kila siku kwenye akaunti zao.",
+    "screen": "USIKURUPUKE KUCHUKUA MKOPO"
+   },
+   {
+    "id": "fact2",
+    "script": "Kumbuka, kila unapoona ujumbe wa 'mkopo papo hapo', benki au taasisi hiyo inatafuta faida kubwa kupitia riba wanayokutoza baada ya malipo ya salary.",
+    "screen": "RIBA NI KIKWAZO KIKUBWA"
+   },
+   {
+    "id": "fact3",
+    "script": "Kukopa milioni moja ili kufunika deni jingine ni kama kuzima moto kwa petroli; unaishia kuwa na madeni mengi na hela haitoshi kabisa.",
+    "screen": "USIHAIRISHE TATIZO LA DENI"
+   },
+   {
+    "id": "fact4",
+    "script": "Angalia vizuri Lipa Namba au taarifa za kadi yako; mara nyingi unajikuta umelipa zaidi ya mara mbili ya kiasi ulichokopa awali kwenye programu hizo.",
+    "screen": "ANGALIA GHARAMA ZA ZIADA"
+   },
+   {
+    "id": "fact5",
+    "script": "Wengi tunasahau kuwa mikopo hii inaweza kuharibu historia yako ya fedha, hivyo siku ukihitaji mkopo mkubwa wa biashara, benki inakukatalia kwa sababu ya deni.",
+    "screen": "HISTORIA YA MIKOPO NI MUHIMU"
+   },
+   {
+    "id": "twist",
+    "script": "Badala ya kukimbilia mkopo, jaribu kuanzisha utaratibu wa kuweka akiba ya dharura hata kama ni shilingi elfu kumi kila mwezi kwenye akaunti yako.",
+    "screen": "ANZA KUWEKA AKIBA SASA"
+   },
+   {
+    "id": "outro",
+    "script": "Je, wewe ushawahi kujikuta kwenye mtego wa riba kubwa kiasi cha kushindwa kulipa deni kwa wakati? Tuambie uzoefu wako hapo chini kwenye maoni.",
+    "screen": "UMESHAKUWA NA DENI KUBWA?"
+   }
+  ],
+  "caption_lines": [
+   "Unakimbilia mikopo ya haraka bila kuangalia riba? 🛑",
+   "Jifunze kusimamia fedha zako ili usijikute kwenye utumwa wa madeni. 💸",
+   "Tuambie, ni mara ngapi umekutana na changamoto za mikopo ya mtandaoni? 👇",
+   "#Fedha #Uchumi #Tanzania #Mikopo #DarEsSalaam #Akiba"
+  ]
+ },
+ {
+  "title": "Mtego wa Mikopo ya Haraka",
+  "segments": [
+   {
+    "id": "hook",
+    "script": "Unajua ile mikopo ya haraka kwenye simu inavyoweza kugeuka kuwa kitanzi cha maisha yako ndani ya mwezi mmoja tu?",
+    "screen": "MKOPO WA SIMU NI MTEGO"
+   },
+   {
+    "id": "fact1",
+    "script": "Wengi tunakimbilia kukopa milioni moja kwa dharura, tukisahau kuwa riba ya kila siku inajilimbikiza haraka sana bila sisi kushtuka.",
+    "screen": "RIBA INAKULA PESA YAKO"
+   },
+   {
+    "id": "fact2",
+    "script": "Kumbuka, ukichelewa kulipa hata siku moja, kile deni la laki mbili linaongezeka kwa adhabu na riba kubwa isiyo na huruma.",
+    "screen": "ADHABU YA KUCHELEWA MALIPO"
+   },
+   {
+    "id": "fact3",
+    "script": "Benki na taasisi za fedha zina mifumo ya kufuatilia historia yako, hivyo deni moja linaweza kukufungia milango ya mikopo mikubwa baadaye.",
+    "screen": "HISTORIA YA MKOPO NI MUHIMU"
+   },
+   {
+    "id": "fact4",
+    "script": "Unapoona Lipa Namba au M-Pesa inakupa ofa ya mkopo, jua hiyo ni biashara inayolenga faida yao, siyo kutatua matatizo yako.",
+    "screen": "BIASHARA SIYO MSAADA"
+   },
+   {
+    "id": "fact5",
+    "script": "Kama huna mpango wa matumizi ya salary au biashara yako, mkopo wa haraka ni njia rahisi ya kuingia kwenye dimbwi la umaskini.",
+    "screen": "USIKOPE KWA MATUMIZI YA HARAKA"
+   },
+   {
+    "id": "twist",
+    "script": "Watu wengi wanaamini kuwa mkopo ndiyo mtaji, lakini ukweli ni kwamba mkopo ni mzigo kama huna biashara inayozalisha faida halisi.",
+    "screen": "MKOPO SIO MTAJI"
+   },
+   {
+    "id": "outro",
+    "script": "Wewe umewahi kujikuta kwenye mtego wa riba kubwa kiasi cha kushindwa kulipa deni? Tuambie uzoefu wako hapo chini kwenye maoni.",
+    "screen": "JE, UMESHAWAHI KUKWAMIA DENI?"
+   }
+  ],
+  "caption_lines": [
+   "Usijikute kwenye mtego wa mikopo ya haraka! 🛑",
+   "Riba za kila siku zinaweza kukumaliza kabla hujazinduka.",
+   "Kabla ya kukopa, jipange vizuri. 📉",
+   "Wewe una mtazamo gani kuhusu mikopo ya simu? Drop comment yako hapa! 👇",
+   "#Fedha #Mikopo #Tanzania #ElimuYaFedha #DarEsSalaam"
+  ]
+ },
+ {
+  "title": "Mtego wa Mikopo ya Haraka",
+  "segments": [
+   {
+    "id": "hook",
+    "script": "Unajua ile mikopo ya mtandaoni inayotumiwa kwa dakika tano? Ile ndio njia rahisi zaidi ya kujikuta kwenye lindi la deni lisiloisha.",
+    "screen": "MIKOPO YA HARAKA NI MTEGO"
+   },
+   {
+    "id": "fact1",
+    "script": "Watu wengi hukimbilia mikopo hii kwa sababu ya dharura kama kodi ya nyumba au ada, bila kuangalia riba inayotakiwa kulipwa kila mwezi.",
+    "screen": "ANGALIA RIBA KABLA YA KUKOPA"
+   },
+   {
+    "id": "fact2",
+    "script": "Kumbuka, kila unapoingiza namba zako za siri kwenye simu, unakubali masharti ambayo mara nyingi huweka riba kubwa kuliko kiasi ulichokopa kwenye akaunti.",
+    "screen": "RIBA NI KUBWA KULIKO MKOPO"
+   },
+   {
+    "id": "fact3",
+    "script": "Wakati unachukua milioni moja, fikiria utawezaje kuirejesha kwa wakati ukiwa na mshahara uleule ambao haujabadilika tangu mwaka jana.",
+    "screen": "JE, UTAKIRUDISHAJE KWA WAKATI?"
+   },
+   {
+    "id": "fact4",
+    "script": "Kukopa ili kulipa deni lingine ni kama kujichimbia shimo kubwa zaidi ambalo linaweza kuharibu kabisa historia yako ya mkopo kwenye benki.",
+    "screen": "USIKOPE ILI KULIPA DENI"
+   },
+   {
+    "id": "fact5",
+    "script": "Tumia huduma za Lipa Namba au SIM banking kwa umakini ili usijikute unamaliza shilingi zako zote kwa ajili ya kulipia riba tu.",
+    "screen": "SIMAMIA HELA ZAKO VIZURI"
+   },
+   {
+    "id": "twist",
+    "script": "Ni bora kuishi kwa bajeti ya laki tano uliyonayo, kuliko kuishi kwa mkopo wa milioni tano ambao unakufanya uwe mtumwa wa riba.",
+    "screen": "ISHI KWA BAJETI YAKO"
+   },
+   {
+    "id": "outro",
+    "script": "Je, wewe ushawahi kukwama kwenye mikopo ya mtandaoni au una mpango wa kuanza kutumia akiba yako badala ya kukopa kila mara?",
+    "screen": "JE, UMEWAHI KUKWAMA KWA MKOPO?"
+   }
+  ],
+  "caption_lines": [
+   "Mikopo ya haraka inaweza kuwa mtego hatari! 💸",
+   "Jifunze kusimamia hela zako kabla ya kuingia kwenye madeni yasiyoisha.",
+   "Wewe una mtazamo gani kuhusu mikopo ya mtandaoni?",
+   "Drop comment yako hapo chini! 👇",
+   "#Fedha #Mikopo #Tanzania #ElimuYaFedha #DarEsSalaam"
+  ]
+ }
+]

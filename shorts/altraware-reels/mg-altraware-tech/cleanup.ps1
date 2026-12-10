@@ -8,6 +8,8 @@ $targets = @(
   "frames",
   "prev", "prev2", "prev3",
   "work\flow",
+  "work\sprites",
+  "work\lines",
   "work\bg_cut",
   "work\sfx_mixkit",
   "work\*.wav",

@@ -1,0 +1,62 @@
+{
+ "duration": 10.161625,
+ "frames30": 305,
+ "source": "whisper",
+ "segments": [
+  [
+   0.0,
+   1.712646
+  ],
+  [
+   2.07225,
+   2.732187
+  ],
+  [
+   2.885625,
+   4.149333
+  ],
+  [
+   4.407708,
+   6.071562
+  ],
+  [
+   6.485937,
+   7.376583
+  ],
+  [
+   7.503375,
+   8.480771
+  ],
+  [
+   8.850979,
+   10.161625
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "$2 ,000 a bag,",
+   "s": 0.0,
+   "e": 1.52
+  },
+  {
+   "text": "unsold,",
+   "s": 1.92,
+   "e": 2.4
+  },
+  {
+   "text": "they'd have to be discounted so fashion houses burn them,",
+   "s": 2.9,
+   "e": 5.92
+  },
+  {
+   "text": "destroying stock protects the price,",
+   "s": 6.34,
+   "e": 8.22
+  },
+  {
+   "text": "until France banned it.",
+   "s": 8.68,
+   "e": 9.98
+  }
+ ]
+}

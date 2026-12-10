@@ -1,0 +1,57 @@
+{
+  "voice": "Achernar",
+  "lang": "sw-TZ",
+  "model": "models/gemini-3.8-live",
+  "segments": [
+    {
+      "id": "hook",
+      "text": "Kuna mkopo wa dakika tano. Na kuna deni la miaka mitano. Tofauti ni sentensi moja tu unayoikosa kabla ya kubonyeza.",
+      "screen": "MKOPO WA DAKIKA 5"
+    },
+    {
+      "id": "f1",
+      "text": "Moja. Kila siku unayochelewa, riba haisimami. Inaongezeka. Wewe unalala, pesa yako inaamka.",
+      "screen": "RIBA HAI...?"
+    },
+    {
+      "id": "f2",
+      "text": "Mbili. Ukikosa malipo ya mkopo mmoja, unaingia kwenye orodha ya wakopaji walioshindwa. Hata ukiwa na kazi nzuri.",
+      "screen": "ORODHA YA WAKOPAJI"
+    },
+    {
+      "id": "f3",
+      "text": "Tatu. Kila app ya mkopo inakuuliza ruhusa ya kuona miamala yako yote. Nyingine zinapiga picha za mawasiliano yako.",
+      "screen": "RUHUSA YA MWASILIANO"
+    },
+    {
+      "id": "f4",
+      "text": "Nne. Hela inayokuja kwa haraka, huwa haitulii. Kwa hiyo inaenda kwenye vitu visivyokulipa, kama pombe, kamari, au vitu vya kujifurahisha.",
+      "screen": "HELA YA HARAKA"
+    },
+    {
+      "id": "f5",
+      "text": "Tano. Benki inapima wajibu wako, sio kipato chako tu. Mtu mwenye laki moja na akiba ana sifa kuliko mwenye milioni tatu na madeni.",
+      "screen": "AKIBA > KIPATO"
+    },
+    {
+      "id": "outro",
+      "text": "Kwa hiyo kabla ya kubonyeza, kaa sekunde tano. Kama hujui riba ni shilingi ngapi kwa mwezi, hiyo si mkopo. Ni mtego.",
+      "screen": "SECONDE 5"
+    },
+    {
+      "id": "cta",
+      "text": "Umeshawahi kukopa kwa dharura? Andika jibu lako kwenye maoni, na fuata kwa siri zingine.",
+      "screen": "MAONI"
+    }
+  ],
+  "captions": [
+    {"id": "hook", "lines": ["Kuna mkopo wa dakika tano", "na deni la miaka mitano"]},
+    {"id": "f1", "lines": ["Kila siku unayochelewa", "riba inaongezeka"]},
+    {"id": "f2", "lines": ["Mkopo mmoja unakuingiza", "kwenye orodha ya wakopaji"]},
+    {"id": "f3", "lines": ["Kila app inakuuliza", "miamala yako yote"]},
+    {"id": "f4", "lines": ["Hela ya haraka", "inakwenda kwa vitu visivyokulipa"]},
+    {"id": "f5", "lines": ["Benki inapima wajibu", "sio kipato tu"]},
+    {"id": "outro", "lines": ["Kama hujui riba ni ngapi", "hiyo si mkopo. Ni mtego."]},
+    {"id": "cta", "lines": ["Kopa kwa dharura?", "Andika kwenye maoni"]}
+  ]
+}

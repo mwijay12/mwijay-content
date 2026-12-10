@@ -1,11 +1,12 @@
-"""Build the layered SFX stem for the Altraware film (Mixkit free set)."""
+"""Layered SFX stem for the Altraware site reel (studio primitives + Mixkit free set)."""
 import subprocess, wave, pathlib
 import numpy as np
 
 SR = 48000
-DUR = 24.6
+DUR = 56.16
 BASE = pathlib.Path(__file__).parent
 LIB = BASE / "work" / "sfx_mixkit"
+STUDIO = BASE.parent.parent.parent / "studio" / "sfx"
 OUT = BASE / "work" / "sfx2.wav"
 
 
@@ -22,32 +23,64 @@ CACHE = {}
 
 def clip(fid):
     if fid not in CACHE:
-        CACHE[fid] = load(LIB / (fid + ".mp3"))
+        p = LIB / (fid + ".mp3")
+        if not p.exists():
+            p = STUDIO / fid
+        CACHE[fid] = load(p) if p.exists() else np.zeros(1)
     return CACHE[fid]
 
 
 # (time, file, gain dB, trim-in, max len)
 CUES = [
-    (0.00, "1486", -14, 0.20, 4.2),   # tunnel reverb woosh under the hook
-    (0.32, "788",  -9,  0.00, 3.4),   # big cinematic impact
-    (2.86, "1492", -11, 0.00, 1.3),   # into scene 2
-    (3.38, "3124", -17, 0.00, .5),    # phone lands
-    (3.66, "3124", -20, 0.00, .5),    # card lands
-    (5.80, "1490", -11, 0.00, 1.7),   # into scene 3
-    (6.58, "3124", -16, 0.00, .5),
-    (6.86, "3124", -18, 0.00, .5),
-    (7.18, "2573", -20, 0.00, 1.5),
-    (8.62, "3124", -17, 0.00, .5),    # malipo card
-    (12.32, "3120", -12, 0.00, 1.6),  # into scene 4
-    (13.20, "275", -20, 0.00, .4),
-    (13.45, "275", -21, 0.00, .4),
-    (13.70, "275", -21, 0.00, .4),
-    (13.95, "275", -22, 0.00, .4),
-    (14.20, "275", -22, 0.00, .4),
-    (14.45, "275", -22, 0.00, .4),
-    (16.58, "488", -14, 0.00, 3.2),   # heartbeat into the calm beat
-    (19.82, "2908", -9, 0.00, 3.6),   # end card hit
-    (23.86, "1490", -19, 0.00, .9),   # tail whoosh
+    (0.00, "1486", -14, 0.20, 4.2),     # tunnel reverb under the address
+    (0.16, "whoosh_transition.wav", -13, 0.00, 1.2),
+    (0.30, "788",  -10, 0.00, 3.4),     # cinematic impact on the hook
+    (2.24, "1492", -11, 0.00, 1.3),     # into "kazi moja"
+    (2.52, "ui_pop.wav", -14, 0.00, .4),
+    (2.72, "ui_pop.wav", -14, 0.00, .4),
+    (2.92, "ui_pop.wav", -14, 0.00, .4),
+    (4.50, "3120", -13, 0.00, 1.6),     # into the mess
+    (4.66, "impact_thunk.wav", -14, 0.00, .8),
+    (5.40, "2573", -20, 0.00, 1.5),     # paper rustle bed
+    (7.60, "3124", -20, 0.00, .5),
+    (8.10, "2573", -24, 0.00, 1.2),
+    (10.16, "1490", -12, 0.00, 1.7),    # into "simu moja"
+    (10.70, "275", -19, 0.00, .4),
+    (11.10, "275", -20, 0.00, .4),
+    (11.50, "275", -20, 0.00, .4),
+    (11.90, "275", -21, 0.00, .4),
+    (13.78, "1492", -12, 0.00, 1.4),    # into Faida POS / CareTrack
+    (13.92, "impact_thunk.wav", -15, 0.00, .8),
+    (14.30, "3124", -17, 0.00, .5),
+    (15.40, "ui_pop.wav", -15, 0.00, .4),
+    (15.62, "ui_pop.wav", -15, 0.00, .4),
+    (15.84, "ui_pop.wav", -16, 0.00, .4),
+    (16.46, "1492", -12, 0.00, 1.4),    # into ShuleAltra Pro
+    (16.80, "3124", -17, 0.00, .5),
+    (17.40, "blueprint_ping.wav", -16, 0.00, .9),
+    (20.02, "1490", -11, 0.00, 1.7),    # into the counter
+    (20.60, "3124", -19, 0.00, .5),
+    (21.80, "3124", -19, 0.00, .5),
+    (23.00, "ui_pop.wav", -16, 0.00, .4),
+    (24.20, "788", -16, 0.00, 2.6),     # price lands
+    (27.90, "3120", -12, 0.00, 1.6),    # into five phases
+    (28.30, "blueprint_ping.wav", -18, 0.00, .8),
+    (28.80, "blueprint_ping.wav", -18, 0.00, .8),
+    (29.30, "blueprint_ping.wav", -18, 0.00, .8),
+    (29.80, "blueprint_ping.wav", -18, 0.00, .8),
+    (30.30, "blueprint_ping.wav", -17, 0.00, .8),
+    (31.90, "twist_bass_sting.wav", -18, 0.00, 1.6),
+    (34.72, "1490", -11, 0.00, 1.7),    # into the morning dashboard
+    (35.20, "ui_pop.wav", -16, 0.00, .4),
+    (36.10, "ui_pop.wav", -16, 0.00, .4),
+    (37.00, "ui_pop.wav", -16, 0.00, .4),
+    (37.90, "blueprint_ping.wav", -17, 0.00, .8),
+    (40.66, "1492", -12, 0.00, 1.4),    # into "mwanzo wa kuzungumza"
+    (41.30, "whoosh_transition.wav", -13, 0.00, 1.1),
+    (44.80, "1490", -13, 0.00, 1.6),    # end card
+    (44.94, "impact_thunk.wav", -11, 0.00, 1.0),
+    (46.10, "twist_bass_sting.wav", -12, 0.00, 2.4),
+    (54.60, "1490", -22, 0.00, .9),     # tail whoosh
 ]
 
 buf = np.zeros(int(DUR * SR) + SR, dtype=np.float64)
@@ -55,9 +88,8 @@ for t, fid, gdb, trim, maxlen in CUES:
     src = clip(fid)
     s0 = int(trim * SR)
     seg = src[s0:s0 + int(maxlen * SR)].copy()
-    if seg.size == 0:
+    if seg.size <= 1:
         continue
-    # short fades to keep edits click-free
     fi = min(int(.004 * SR), seg.size // 4)
     fo = min(int(.12 * SR), seg.size // 3)
     if fi > 1:
@@ -71,7 +103,7 @@ for t, fid, gdb, trim, maxlen in CUES:
 
 buf = buf[:int(DUR * SR)]
 peak = float(np.max(np.abs(buf))) + 1e-12
-buf = buf / peak * 0.72  # leave headroom; mixer rescales anyway
+buf = buf / peak * 0.72
 
 stereo = np.stack([buf, buf], axis=1)
 pcm = np.clip(stereo, -1, 1)
@@ -81,4 +113,4 @@ with wave.open(str(OUT), "wb") as w:
     w.setframerate(SR)
     w.writeframes((pcm * 32767).astype(np.int16).tobytes())
 
-print("wrote", OUT.name, round(len(buf) / SR, 2), "s | peak", round(20 * np.log10(peak), 1), "dBFS before norm")
+print("wrote", OUT.name, round(len(buf) / SR, 2), "s | cues", len(CUES), "| peak", round(20 * np.log10(peak), 1), "dBFS before norm")

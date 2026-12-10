@@ -1,0 +1,66 @@
+{
+  "slug": "christ-has-come-visual",
+  "title": "Christ Has Come — Mercy · Treblo",
+  "artist": "Mercy · Treblo",
+  "type": "music-visual-reel",
+  "duration_s": 75,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "audio": {
+    "source": "Christ Has Come - Mercy - Treblo.mp3",
+    "segment": [
+      127,
+      202
+    ],
+    "mix": "song.wav",
+    "target_lufs": -14,
+    "true_peak": -1.5
+  },
+  "acts": [
+    {
+      "t": [
+        0,
+        2
+      ],
+      "name": "cold open"
+    },
+    {
+      "t": [
+        2,
+        7.4
+      ],
+      "name": "light arrives"
+    },
+    {
+      "t": [
+        59.7,
+        62.2
+      ],
+      "name": "held breath"
+    },
+    {
+      "t": [
+        61.9,
+        65
+      ],
+      "name": "bloom"
+    },
+    {
+      "t": [
+        65.1,
+        75
+      ],
+      "name": "end card"
+    }
+  ],
+  "output": "out/Christ-Has-Come---Mercy-Treblo.mp4",
+  "qa": {
+    "duration_s": 75,
+    "lufs": -14,
+    "frames": 2250,
+    "freeze_black": "intentional fades at 0.0-0.57s and 74.57-74.97s"
+  }
+}

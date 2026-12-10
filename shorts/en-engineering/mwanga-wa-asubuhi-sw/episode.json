@@ -1,0 +1,93 @@
+{
+  "niche": "en-engineering",
+  "slug": "mwanga-wa-asubuhi-sw",
+  "title": "Safari ya mwanga",
+  "language": "sw",
+  "track": "A",
+  "song": {
+    "file": "Christ Has Come - Mercy - Treblo.mp3",
+    "artist": "Mercy Treblo",
+    "segment": [
+      0,
+      75
+    ]
+  },
+  "duration_s": 75,
+  "fps": 30,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "vo": null,
+  "acts": [
+    {
+      "name": "launch",
+      "t": [
+        0,
+        8
+      ],
+      "note": "sun ignites, telemetry boots"
+    },
+    {
+      "name": "travel",
+      "t": [
+        8,
+        16
+      ],
+      "note": "photon beam crosses the void; 08:20 countdown"
+    },
+    {
+      "name": "arrive",
+      "t": [
+        16,
+        23.5
+      ],
+      "note": "earth limb; five-layer atmosphere cross-section"
+    },
+    {
+      "name": "scatter",
+      "t": [
+        23.5,
+        33.5
+      ],
+      "note": "Rayleigh: 450 nm scattered, 700 nm passes"
+    },
+    {
+      "name": "refract",
+      "t": [
+        33.5,
+        42
+      ],
+      "note": "0.5 degree atmospheric refraction"
+    },
+    {
+      "name": "reveal",
+      "t": [
+        42,
+        50.5
+      ],
+      "note": "orb rises over ridges"
+    },
+    {
+      "name": "finale",
+      "t": [
+        50.5,
+        68
+      ],
+      "note": "bloom, dust, sky glow"
+    },
+    {
+      "name": "endcard",
+      "t": [
+        68,
+        75
+      ],
+      "note": "title + datum"
+    }
+  ],
+  "audio": {
+    "mix": "mix.wav",
+    "lufs": -14,
+    "true_peak": -1.5
+  }
+}
