@@ -34,8 +34,10 @@ from pathlib import Path
 VOICEBOX_EXE = Path(r"C:\Users\MWIJAY TECH\AppData\Local\Voicebox\voicebox-server.exe")
 VOICEBOX_DATA_DIR = Path(r"C:\Users\MWIJAY TECH\AppData\Roaming\sh.voicebox.app")
 DEFAULT_ENV_PATHS = [
+    Path(__file__).resolve().parent / ".env",
     Path(__file__).resolve().parents[2] / ".env",
     Path(__file__).resolve().parents[3] / ".env",
+    Path(r"C:\Users\MWIJAY TECH\Desktop\AltrawareVoice\.env"),  # studio root (GEMINI_API_KEY.._14)
 ]
 DEFAULT_VOICEBOX_PORT = 17493
 

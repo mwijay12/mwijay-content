@@ -1,4 +1,4 @@
-import http.server, socketserver, urllib.parse, pathlib, sys
+import base64, binascii, http.server, socketserver, urllib.parse, pathlib, sys
 
 OUT = pathlib.Path(r'C:\Users\MWIJAY TECH\Desktop\AltrawareVoice\video generation\shorts\altraware-reels\mg-altraware-tech\work\flow')
 OUT.mkdir(parents=True, exist_ok=True)
@@ -19,6 +19,12 @@ class H(http.server.BaseHTTPRequestHandler):
         name = (q.get('name') or ['clip.bin'])[0].replace('/', '_')
         n = int(self.headers.get('Content-Length', 0))
         data = self.rfile.read(n)
+        # the page posts base64 (raw binary bodies get mangled in transit) -> decode here
+        if data[:2] != b'\xff\xd8' and data[:4] != b'\x89PNG':
+            try:
+                data = base64.b64decode(data, validate=False)
+            except (binascii.Error, ValueError):
+                pass
         p = OUT / name
         p.write_bytes(data)
         self.send_response(200); self._cors()

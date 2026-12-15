@@ -67,10 +67,11 @@ for (let n = 1; n <= 192; n++) {
   im.src = './assets/silk/f' + String(n).padStart(3, '0') + '.jpg';
 }
 
-const stillSrc = { arch: 'arch.jpg', liquid: 'liquid.jpg', phone: 'phone.png', card: 'card.png', logo: 'logo.png', logo_white: 'logo_white.png', logo_lime: 'logo_lime.png',
-  cream: 'cream.jpg', studio: 'studio.jpg', mesh: 'mesh.jpg', glass: 'glass.jpg',
-  disorder: 'disorder.jpg', phone_crack: 'phone_crack.jpg', ledger: 'ledger.jpg',
-  s_papers: 'sprites/s_papers.png', s_calc: 'sprites/s_calc.png', s_book: 'sprites/s_book.png', s_pencil: 'sprites/s_pencil.png' };
+const stillSrc = { logo: 'logo.png', logo_white: 'logo_white.png', logo_lime: 'logo_lime.png',
+  // v5 Flow plates — photographic sets
+  bg_ribbons: 'bg_ribbons.jpg', bg_phone: 'bg_phone.jpg', bg_letters: 'bg_letters.jpg',
+  bg_receipt: 'bg_receipt.jpg', bg_glass: 'bg_glass.jpg', bg_chaos: 'bg_chaos.jpg',
+  bg_phone_cut: 'bg_phone_cut.png', bg_receipt_cut: 'bg_receipt_cut.png' };
 const stills = {};
 const stillLoads = Object.entries(stillSrc).map(([k, f]) => new Promise(res => {
   const im = new Image();

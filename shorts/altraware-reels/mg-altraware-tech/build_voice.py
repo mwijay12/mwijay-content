@@ -1,12 +1,12 @@
-﻿import json, subprocess, tempfile
+import json, subprocess, tempfile
 from pathlib import Path
 import numpy as np, soundfile as sf
 
 SR = 48000
 FPS = 60
-TOTAL = 56.16
+TOTAL = 57.4
 LINES = [f'L{i:02d}' for i in range(1, 11)]
-STARTS = [0.18, 2.26, 4.58, 10.22, 13.84, 16.52, 20.14, 27.97, 34.86, 40.84]
+STARTS = [0.18, 4.02, 9.87, 14.80, 20.27, 26.41, 32.30, 37.65, 43.08, 49.84]
 
 def load(p):
     with tempfile.NamedTemporaryFile(suffix='.wav', delete=False) as tmp: tp = Path(tmp.name)

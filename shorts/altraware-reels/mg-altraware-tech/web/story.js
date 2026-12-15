@@ -1,30 +1,35 @@
-// Timeline for "Altraware — Tovuti" (60 fps, 1080x1920)
-// Voice line durations are measured (Kore TTS); scene cuts sit just after each line ends.
+// Timeline for "Altraware — Tovuti" v5 (60 fps, 1080x1920)
+// Generated voice line windows (build_voice.py STARTS + measured mp3 durations):
+//   L01 0.18–3.50  L02 4.02–9.35  L03 9.87–14.28  L04 14.80–19.75  L05 20.27–25.89
+//   L06 26.41–31.78  L07 32.30–37.13  L08 37.65–42.56  L09 43.08–49.32  L10 49.84–54.93
+// Every scene change and every element beat lands on a spoken phrase, never between lines.
 export const FPS = 60;
-export const DUR = 56.16;
-export const TOTAL = Math.round(DUR * FPS); // 3370 frames
+export const DUR = 57.4;
+export const TOTAL = Math.round(DUR * FPS);
+
 export const SCENES = [
-  { from: 0.00,  to: 2.10,  draw: 's01' }, // L01 hii hapa altra.tanzaniareach.com
-  { from: 2.10,  to: 4.44,  draw: 's02' }, // L02 karatasi, excel, whatsapp
-  { from: 4.44,  to: 10.11, draw: 's03' }, // L03 ramani, hesabu, stoki, majalada
-  { from: 10.11, to: 13.72, draw: 's04' }, // L04 kama simu moja
-  { from: 13.72, to: 16.40, draw: 's05' }, // L05 faida pos, caretrack
-  { from: 16.40, to: 20.06, draw: 's06' }, // L06 shulealtra pro
-  { from: 20.06, to: 27.93, draw: 's07' }, // L07 kumi na moja + bei
-  { from: 27.93, to: 34.77, draw: 's08' }, // L08 awamu tano
-  { from: 34.77, to: 40.72, draw: 's09' }, // L09 fikiria ofisi yako
-  { from: 40.72, to: 44.87, draw: 's10' }, // L10 tovuti ni mwanzo
-  { from: 44.87, to: 56.16, draw: 's11' }, // end card
+  { from: 0.00,  to: 3.72,  draw: 's01' }, // 01  leo, kila kitu kimegawanyika
+  { from: 3.72,  to: 9.57,  draw: 's02' }, // 02  karatasi. excel. whatsapp. kazi moja, sehemu tatu.
+  { from: 9.57,  to: 14.50, draw: 's03' }, // 03  hesabu zinapotea. stoki hailingani. mteja anasubiri.
+  { from: 14.50, to: 20.09, draw: 's04' }, // 04  halafu, mstari mmoja wa kijani. simu moja inafanya vyote.
+  { from: 20.09, to: 26.23, draw: 's05' }, // 05  mteja analipa. hela inaonekana. stoki inapungua. kila mtu anajua.
+  { from: 26.23, to: 32.12, draw: 's06' }, // 06  faida pos kwa maduka. caretrack kwa vituo vya watoto.
+  { from: 32.12, to: 37.47, draw: 's07' }, // 07  shulealtra pro kwa shule: necta, malipo, sms za wazazi.
+  { from: 37.47, to: 42.86, draw: 's08' }, // 08  kazi kumi na moja zinaendeshwa leo. bei ziko wazi.
+  { from: 42.86, to: 49.60, draw: 's09' }, // 09  hatuandiki msimbo kabla ya makubaliano. awamu tano.
+  { from: 49.60, to: 57.40, draw: 's10' }, // 10  asubuhi unabonyeza. link iko kwenye bio.
 ];
+
+// spoken windows — elements fire on these
 export const CUES = [
-  { start: 0.18,  end: 1.88,  text: 'Hii hapa altra.tanzaniareach.com.' },
-  { start: 2.26,  end: 4.22,  text: 'Karatasi, Excel, WhatsApp. Kazi moja imegawanyika sehemu tatu.' },
-  { start: 4.58,  end: 9.88,  text: 'Ramani. Hesabu. Stoki. Majalada.' },
-  { start: 10.22, end: 13.46, text: 'Kama simu moja ilifanya vyote? Mteja analipa. Hela inaonekana.' },
-  { start: 13.84, end: 16.15, text: 'Faida POS, kwa maduka. CareTrack, kwa vituo vya watoto.' },
-  { start: 16.52, end: 19.81, text: 'ShuleAltra Pro: NECTA, malipo, SMS za wazazi.' },
-  { start: 20.14, end: 27.64, text: 'Kazi kumi na moja zinazoendeshwa. Bei ziko wazi.' },
-  { start: 27.97, end: 34.44, text: 'Hatuanzi kuandika msimbo kabla ya makubaliano.' },
-  { start: 34.86, end: 40.44, text: 'Fikiria ofisi yako ikiwa imepangwa.' },
-  { start: 40.84, end: 44.62, text: 'Tovuti ni mwanzo wa kuzungumza.' },
+  { start: 0.18,  end: 3.50,  text: 'Leo, kila kitu kimegawanyika.' },
+  { start: 4.02,  end: 9.35,  text: 'Karatasi. Excel. WhatsApp. Kazi moja, sehemu tatu.' },
+  { start: 9.87,  end: 14.28, text: 'Hesabu zinapotea. Stoki hailingani. Mteja anasubiri.' },
+  { start: 14.80, end: 19.75, text: 'Halafu, mstari mmoja wa kijani. Simu moja inafanya vyote.' },
+  { start: 20.27, end: 25.89, text: 'Mteja analipa. Hela inaonekana. Stoki inapungua. Kila mtu anajua.' },
+  { start: 26.41, end: 31.78, text: 'Faida POS kwa maduka. CareTrack kwa vituo vya watoto.' },
+  { start: 32.30, end: 37.13, text: 'ShuleAltra Pro kwa shule: NECTA, malipo, SMS za wazazi.' },
+  { start: 37.65, end: 42.56, text: 'Kazi kumi na moja zinaendeshwa leo. Bei ziko wazi.' },
+  { start: 43.08, end: 49.32, text: 'Hatuandiki msimbo kabla ya makubaliano. Awamu tano.' },
+  { start: 49.84, end: 54.93, text: 'Asubuhi unabonyeza, unaona jana ilikuwa aje. Link iko kwenye bio.' },
 ];
