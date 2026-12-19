@@ -1,0 +1,12 @@
+{
+  "title": "Altraware-Reverse-API-Engineering-Noellyne",
+  "track": "altraware-business-reel",
+  "language": "sw",
+  "tts_engine": "gemini",
+  "gemini_voice": "Kore",
+  "gemini_style": "Speak in clear, warm, natural Tanzanian Swahili (Kiswahili sanifu) like a confident modern female developer-coach and tech presenter on a flagship developer reel. Hook: curious, teasing and punchy on the question, then an upbeat promise. Tips: crisp counted list from moja to tano with a practical, energetic coaching tone, slightly slower and emphatic on every technical term and step. Pitch: warm, polished, motivating. CTA: bright, friendly invitation. Pronounce English technical words (API, reverse API engineering, app, DevTools, F12, Network, Reload, request, status code, Copy as cURL, terminal, Postman, JSON, mitmproxy, certificate, HTTPS, JavaScript, fetch, api/v1, bundle, endpoints, keys, Terms of Service, rate limit, public-apis, Altraware Technology, Comment API, checklist) naturally in English inside the Swahili flow.",
+  "no_music": true,
+  "music_track": "studio/music/sw_eastafrica_groove.mp3",
+  "music_db": -12.0,
+  "music_drop_at": 6.0
+}

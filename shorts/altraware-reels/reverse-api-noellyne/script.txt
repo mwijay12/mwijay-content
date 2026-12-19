@@ -1,0 +1,8 @@
+Tovuti hii inaita API gani? Karibu kwenye reverse API engineering — hatua tano za kugundua API iliyofichwa nyuma ya app au tovuti yoyote.
+Moja: fungua DevTools. Bonyeza F12, chagua tab ya Network, kisha bonyeza Reload. Kila request ambayo tovuti inatuma kwa seva inaonekana hapa — jina, njia, na status code.
+Mbili: chagua request moja, bonyeza Copy, kisha Copy as cURL. Ibandike kwenye terminal au Postman — unapata jibu halisi la JSON, bila kubashiri.
+Tatu: ni app ya simu? Tumia mitmproxy. Weka certificate yake kwenye simu, kisha fungua app — unaona kila request ya HTTPS, hata ile iliyofichwa.
+Nne: tafuta kwenye JavaScript. Fungua DevTools, search fetch au api/v1 kwenye bundle — endpoints na keys zilizofichwa zinaonekana haraka.
+Tano: heshimu sheria. Soma Terms of Service, usivuke rate limit, na usiibe key ya mtu. Kwa mazoezi, tumia API za bure kwenye repo ya public-apis.
+Altraware Technology tunakujengea API, tovuti na app — salama, zenye nyaraka kamili, na tayari kwa wateja wako.
+Comment API chini — nitakutumia checklist ya hatua tano!

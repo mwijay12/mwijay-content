@@ -1,0 +1,8 @@
+Which API does this website call? Welcome to reverse API engineering — five steps to uncover the hidden API behind any app or website.
+One: open DevTools. Press F12, choose the Network tab, then hit Reload. Every request the website sends to its server shows up here — name, path and status code.
+Two: select one request, click Copy, then Copy as cURL. Paste it into a terminal or Postman — you get the real JSON response, no guessing.
+Three: a mobile app? Use mitmproxy. Install its certificate on the phone, then open the app — you see every HTTPS request, even the hidden ones.
+Four: search the JavaScript. Open DevTools, search fetch or api/v1 inside the bundle — hidden endpoints and keys surface fast.
+Five: respect the rules. Read the Terms of Service, don't bypass rate limits, and never steal someone's key. For practice, use free APIs from the public-apis repo.
+Altraware Technology builds your API, website and app — secure, fully documented, and ready for your customers.
+Comment API below — I'll send you the five-step checklist!
