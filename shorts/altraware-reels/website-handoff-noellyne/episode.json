@@ -1,0 +1,12 @@
+{
+  "title": "Altraware-Website-Handoff-Noellyne",
+  "track": "altraware-business-reel",
+  "language": "sw",
+  "tts_engine": "gemini",
+  "gemini_voice": "Kore",
+  "gemini_style": "Speak in clear, warm, natural Tanzanian Swahili (Kiswahili sanifu) like a confident modern female web-studio consultant and tech presenter on a flagship business reel. Hook: direct, bold and punchy on the warning, then an upbeat promise. Trap: conversational, slightly playful mimicry on 'What do you think?'. Walkthrough: crisp, practical and reassuring coaching tone. Question: emphatic and confident on the contrast between 'Do you like it?' and the better question. Value/scope: calm, structured and trustworthy on the four handoff boundaries. Pitch: warm and proud when naming the real local builds. CTA: bright, friendly invitation. Pronounce English technical words (website, link, build, poll, user journeys, trust blocks, mobile speed, text, What do you think, swatch, Altraware Technology, walkthrough, reviews, fold, headline, booking, sim, Do you like it, Does this make it easier for buyers to trust you and enquire, business tools, Good code, framing value, offline-first, mobile conversion, scope, deposit, revisions, Unconditional Love Foundation, StudyDesk, UAUTConnect, stage, altra.tanzaniareach.com, tools, Comment HANDOFF, client-demo checklist) naturally in English inside the Swahili flow.",
+  "no_music": true,
+  "music_track": "studio/music/sw_eastafrica_groove.mp3",
+  "music_db": -12.0,
+  "music_drop_at": 6.0
+}
