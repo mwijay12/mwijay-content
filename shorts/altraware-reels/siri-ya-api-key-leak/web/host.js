@@ -131,21 +131,6 @@ export function createHost(ctx, RIG, LIPSYNC, IMGS, POSE_BEATS) {
     const pulse = ctx.createLinearGradient(pulseX - 180, 0, pulseX + 180, 0);
     pulse.addColorStop(0, beat.deskLip + '00'); pulse.addColorStop(0.5, beat.deskLip + 'ee'); pulse.addColorStop(1, beat.deskLip + '00');
     ctx.fillStyle = pulse; ctx.fillRect(0, SURFACE_Y - 1, W, 5);
-
-    // Pinned paper-cutout note on far-left desk corner (clear of caption pill)
-    ctx.save();
-    ctx.translate(92, SURFACE_Y + 24); ctx.rotate(-0.09); ctx.scale(0.76, 0.76);
-    ctx.shadowColor = 'rgba(0,0,0,0.35)'; ctx.shadowBlur = 14; ctx.shadowOffsetY = 6;
-    ctx.fillStyle = '#fef9c3';
-    ctx.beginPath();
-    ctx.moveTo(-62, -32); ctx.lineTo(62, -32); ctx.lineTo(62, 34);
-    for (let x = 62; x >= -62; x -= 12) ctx.lineTo(x, 34 + (Math.abs(x) % 24 === 0 ? 5 : -2));
-    ctx.closePath(); ctx.fill();
-    ctx.shadowColor = 'transparent';
-    ctx.strokeStyle = 'rgba(100,116,139,0.45)'; ctx.lineWidth = 2;
-    ctx.beginPath(); ctx.moveTo(-42, -8); ctx.lineTo(38, -8); ctx.moveTo(-42, 8); ctx.lineTo(26, 8); ctx.stroke();
-    ctx.fillStyle = beat.accent; ctx.beginPath(); ctx.arc(0, -22, 5, 0, Math.PI * 2); ctx.fill();
-    ctx.restore();
     ctx.restore();
   }
 

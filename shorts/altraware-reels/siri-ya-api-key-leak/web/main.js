@@ -7,7 +7,7 @@ import { createHost } from './host.js';
 
 const W = 1080, H = 1920;
 const BX = 80, BY = 388, BW = 880, BH = 530;      // artifact band: right edge 960 (>=120px right safe margin)
-const CAP_BOTTOM = 1722;                           // caption pill bottom anchor (>=180px bottom safe margin)
+const CAP_BOTTOM = 1516;                           // caption pill bottom edge: stays above y=1520 (IG/TikTok UI zone starts y>=1580)
 const canvas = document.getElementById('c');
 const ctx = canvas.getContext('2d');
 const hash = (n) => { const x = Math.sin(n * 12.9898) * 43758.5453; return x - Math.floor(x); };
@@ -18,58 +18,58 @@ const loadImage = (src) => new Promise((res, rej) => {
 const BEAT_DEF = [
   {
     id: 'hook', num: '00', tag: 'HATARI', plate: 'set_hook',
-    accent: '#dc2626', bgTop: '#fff8f3', bgBot: '#fbdcd0',
-    ink: '#2b120c', muted: '#7a4a3d', scrim: 'rgba(255,248,243,0.94)', scrimSoft: 'rgba(255,248,243,0.60)',
+    accent: '#dc2626', bgTop: '#fdeeea', bgBot: '#f7d6cd',
+    ink: '#2b120c', muted: '#7a4a3d', scrim: 'rgba(253,238,234,0.94)', scrimSoft: 'rgba(253,238,234,0.60)',
     cardBg: 'rgba(255,253,250,0.90)', cardBorder: 'rgba(220,38,38,0.22)',
-    deskTop: '#eedbd0', deskFront: '#dfc2b1', deskBot: '#c8a08a', deskLip: '#dc2626',
+    deskTop: '#f2ddd6', deskFront: '#e6c7bd', deskBot: '#d0a99c', deskLip: '#dc2626',
     h1: 'Ukipost hii kitu moja tu,', h2: 'akaunti yako inaenda leo.',
   },
   {
     id: 'sababu', num: '01', tag: 'SABABU', plate: 'set_sababu',
-    accent: '#2563eb', bgTop: '#f5f8fe', bgBot: '#d8e5fb',
-    ink: '#0e1a3a', muted: '#46587e', scrim: 'rgba(245,248,254,0.94)', scrimSoft: 'rgba(245,248,254,0.60)',
-    cardBg: 'rgba(255,255,255,0.88)', cardBorder: 'rgba(37,99,235,0.22)',
-    deskTop: '#dde5f2', deskFront: '#c9d6ea', deskBot: '#adbfda', deskLip: '#2563eb',
-    h1: 'API key ni funguo,', h2: 'ya akaunti yako.',
+    accent: '#6d28d9', bgTop: '#f3effb', bgBot: '#ded4f5',
+    ink: '#1e1145', muted: '#57497e', scrim: 'rgba(243,239,251,0.94)', scrimSoft: 'rgba(243,239,251,0.60)',
+    cardBg: 'rgba(255,255,255,0.88)', cardBorder: 'rgba(109,40,217,0.24)',
+    deskTop: '#e4ddf2', deskFront: '#d3c8ea', deskBot: '#b9acd9', deskLip: '#6d28d9',
+    h1: 'API key ni funguo', h2: 'ya akaunti yako.',
   },
   {
-    id: 'vyujo', num: '02', tag: 'VYUJO', plate: 'set_vyujo',
-    accent: '#7c3aed', bgTop: '#f8f5fe', bgBot: '#e4dbfb',
-    ink: '#1e1145', muted: '#57497e', scrim: 'rgba(248,245,254,0.94)', scrimSoft: 'rgba(248,245,254,0.60)',
-    cardBg: 'rgba(255,255,255,0.88)', cardBorder: 'rgba(124,58,237,0.24)',
-    deskTop: '#e6e0f2', deskFront: '#d4cbea', deskBot: '#bbb0da', deskLip: '#7c3aed',
+    id: 'vyujo', num: '02', tag: 'UVUJAJI', plate: 'set_vyujo',
+    accent: '#2563eb', bgTop: '#eaf4fc', bgBot: '#d1e5f8',
+    ink: '#0e1a3a', muted: '#46587e', scrim: 'rgba(234,244,252,0.94)', scrimSoft: 'rgba(234,244,252,0.60)',
+    cardBg: 'rgba(255,255,255,0.88)', cardBorder: 'rgba(37,99,235,0.24)',
+    deskTop: '#dde9f5', deskFront: '#c8dbee', deskBot: '#abc6e2', deskLip: '#2563eb',
     h1: 'Nyingi zinavuja huko,', h2: 'bila wewe kujua.',
   },
   {
     id: 'sheria1', num: '03', tag: 'SHERIA 01', plate: 'set_sheria1',
-    accent: '#be123c', bgTop: '#fff5f7', bgBot: '#fbd9e1',
-    ink: '#3a0a15', muted: '#7c4a56', scrim: 'rgba(255,245,247,0.94)', scrimSoft: 'rgba(255,245,247,0.60)',
+    accent: '#be123c', bgTop: '#fdf1e7', bgBot: '#f8dcc5',
+    ink: '#3b150e', muted: '#7a4a41', scrim: 'rgba(253,241,231,0.94)', scrimSoft: 'rgba(253,241,231,0.60)',
     cardBg: 'rgba(255,255,255,0.88)', cardBorder: 'rgba(190,18,60,0.24)',
-    deskTop: '#f2e0e4', deskFront: '#e6cbd1', deskBot: '#cdadb6', deskLip: '#be123c',
+    deskTop: '#f1e0d2', deskFront: '#e7ccb7', deskBot: '#d2ad93', deskLip: '#be123c',
     h1: 'Sheria 01: Usipige picha.', h2: 'Ficha kabla ya kupost.',
   },
   {
     id: 'sheria2', num: '04', tag: 'SHERIA 02', plate: 'set_sheria2',
-    accent: '#d97706', bgTop: '#fffaf0', bgBot: '#fdebc8',
-    ink: '#3b2208', muted: '#7a5a33', scrim: 'rgba(255,250,240,0.94)', scrimSoft: 'rgba(255,250,240,0.60)',
+    accent: '#d97706', bgTop: '#e9f8f3', bgBot: '#cdeee5',
+    ink: '#0f2e28', muted: '#3f655c', scrim: 'rgba(233,248,243,0.94)', scrimSoft: 'rgba(233,248,243,0.60)',
     cardBg: 'rgba(255,255,255,0.88)', cardBorder: 'rgba(217,119,6,0.26)',
-    deskTop: '#f3e7d2', deskFront: '#e8d6b8', deskBot: '#d3bb97', deskLip: '#d97706',
+    deskTop: '#d9ede6', deskFront: '#c2e1d7', deskBot: '#a3cdc0', deskLip: '#d97706',
     h1: 'Sheria 02: Key kwenye .env tu.', h2: 'Wala usiipush GitHub.',
   },
   {
     id: 'sheria3', num: '05', tag: 'SHERIA 03', plate: 'set_sheria3',
-    accent: '#059669', bgTop: '#f3fdf8', bgBot: '#d5f2e4',
-    ink: '#0b2b20', muted: '#456358', scrim: 'rgba(243,253,248,0.94)', scrimSoft: 'rgba(243,253,248,0.60)',
+    accent: '#059669', bgTop: '#eef8ef', bgBot: '#d4ecd7',
+    ink: '#0b2b20', muted: '#456358', scrim: 'rgba(238,248,239,0.94)', scrimSoft: 'rgba(238,248,239,0.60)',
     cardBg: 'rgba(255,255,255,0.88)', cardBorder: 'rgba(5,150,105,0.24)',
-    deskTop: '#dcece3', deskFront: '#c3dfd0', deskBot: '#a5c9b5', deskLip: '#059669',
+    deskTop: '#dcecdb', deskFront: '#c5dec6', deskBot: '#a7c8ab', deskLip: '#059669',
     h1: 'Sheria 03: Ikileak, revoke.', h2: 'Badilisha key mpya mara moja.',
   },
   {
     id: 'outro', num: '06', tag: 'SAVE', plate: 'set_outro',
-    accent: '#059669', bgTop: '#fbfdf9', bgBot: '#e7f6ee',
-    ink: '#132b22', muted: '#4a6b5f', scrim: 'rgba(251,253,249,0.92)', scrimSoft: 'rgba(251,253,249,0.56)',
+    accent: '#059669', bgTop: '#f3faf4', bgBot: '#dff2e6',
+    ink: '#132b22', muted: '#4a6b5f', scrim: 'rgba(243,250,244,0.92)', scrimSoft: 'rgba(243,250,244,0.56)',
     cardBg: '#0B1220', cardBorder: 'rgba(201,242,78,0.24)',
-    deskTop: '#e6e6d2', deskFront: '#d4d4b8', deskBot: '#bcbc9d', deskLip: '#059669',
+    deskTop: '#e4eee1', deskFront: '#d0e2d0', deskBot: '#b2ceb7', deskLip: '#059669',
     h1: 'Save hii usiisahau!', h2: 'Link na maelezo yapo chini.',
   },
 ];
@@ -364,31 +364,36 @@ function drawCaptionPill(f) {
   const alpha = smooth(cap.a, cap.a + 4, f) * (1 - smooth(cap.b - 3, cap.b, f) * 0.35);
   ctx.save();
   ctx.globalAlpha = clamp(alpha, 0, 1);
-  ctx.font = '700 34px AltraSans, sans-serif';
-
-  const words = cap.text.split(' ');
-  const lines = []; let cur = '';
-  for (const w of words) {
-    const test = cur ? `${cur} ${w}` : w;
-    if (ctx.measureText(test).width > 760 && cur) { lines.push(cur); cur = w; }
-    else cur = test;
-  }
-  if (cur) lines.push(cur);
-
-  const lineH = 44;
-  const maxW = Math.max(...lines.map((l) => ctx.measureText(l).width));
-  const pillW = Math.min(840, maxW + 76);
-  const pillH = lines.length * lineH + 34;
+  // Safe-zone caption box: pill bottom never crosses CAP_BOTTOM (1516); max 2 short lines via auto-fit.
+  const padX = 42, padY = 15, maxW = 840 - padX * 2;
+  const wrap = (size) => {
+    ctx.font = `700 ${size}px AltraSans, sans-serif`;
+    const lines = []; let cur = '';
+    for (const w of cap.text.split(' ')) {
+      const test = cur ? `${cur} ${w}` : w;
+      if (ctx.measureText(test).width > maxW && cur) { lines.push(cur); cur = w; }
+      else cur = test;
+    }
+    if (cur) lines.push(cur);
+    return lines;
+  };
+  let size = 32, lines = wrap(size);
+  while (lines.length > 2 && size > 22) { size -= 1; lines = wrap(size); }
+  ctx.font = `700 ${size}px AltraSans, sans-serif`;
+  const lineH = Math.round(size * 1.24);
+  const maxLineW = Math.max(...lines.map((l) => ctx.measureText(l).width));
+  const pillW = Math.min(840, maxLineW + padX * 2);
+  const pillH = lines.length * lineH + padY * 2;
   const px = (W - pillW) / 2, py = CAP_BOTTOM - pillH;
 
-  ctx.shadowColor = 'rgba(0,0,0,0.45)'; ctx.shadowBlur = 24; ctx.shadowOffsetY = 10;
-  ctx.fillStyle = 'rgba(15, 23, 42, 0.94)';
+  ctx.shadowColor = 'rgba(0,0,0,0.42)'; ctx.shadowBlur = 18; ctx.shadowOffsetY = 8;
+  ctx.fillStyle = 'rgba(15, 23, 42, 0.95)';
   ctx.beginPath(); ctx.roundRect(px, py, pillW, pillH, 22); ctx.fill();
-  ctx.shadowColor = 'transparent';
+  ctx.shadowColor = 'transparent'; ctx.shadowOffsetY = 0;
   ctx.strokeStyle = 'rgba(255,255,255,0.14)'; ctx.lineWidth = 1.5; ctx.stroke();
 
   ctx.fillStyle = '#ffffff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-  lines.forEach((line, i) => ctx.fillText(line, W / 2, py + 17 + lineH * (i + 0.5)));
+  lines.forEach((line, i) => ctx.fillText(line, W / 2, py + padY + lineH * (i + 0.5) + 1));
   ctx.restore();
 }
 

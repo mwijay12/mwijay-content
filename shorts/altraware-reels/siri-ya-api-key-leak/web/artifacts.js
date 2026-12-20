@@ -254,7 +254,7 @@ function sababu(g, env) {
     }
     if (igP > 0 && fbP > 0) {
       g.save(); g.globalAlpha = clamp(fbP * 2);
-      T(g, 'au', 698, 628, '500 14px "JetBrains Mono", monospace', C.faint, 'center');
+      T(g, 'au', 698, 628, '700 14px "JetBrains Mono", monospace', C.ink, 'center');
       g.restore();
     }
 
@@ -346,9 +346,9 @@ function vyujo(g, env) {
     { x: 384, y: 666, key: 'tiktok', title: 'TikTok', sub: 'video & comments', tint: C.cyanBg, col: '#0E7490', icon: (gg, cx, cy, s) => iconMusicNote(gg, cx, cy, s * 1.35, '#0E7490') },
     { x: 668, y: 666, key: 'repos', title: 'GitHub repos', sub: 'public repos', tint: C.violetBg, col: C.violet, icon: (gg, cx, cy, s) => ghMark(gg, cx, cy, s * 1.65, C.violet) },
   ];
-  tiles.forEach((t) => {
+  tiles.forEach((t, i) => {
     const W = 268, H = 186;
-    const t0 = at('L03', t.key, { off: -0.10 });
+    const t0 = 0.42 + i * 0.26;   // fast stagger: all 4 channels land by ~1.2s (no lingering "?" slots)
     const p = smooth(t0, t0 + 0.26, lt);
     if (p <= 0) {
       // ghost placeholder so the grid holds shape before the channel lands
@@ -366,8 +366,8 @@ function vyujo(g, env) {
       const tp = smooth(t0 + 0.16, t0 + 0.36, lt);
       if (tp > 0) {
         const F = '700 13px "JetBrains Mono", monospace';
-        const lw = tw(g, 'VYUJA', F);
-        pill(g, 'VYUJA', t.x + W - 16 - (lw + 24), t.y + 16, { font: F, bg: C.redBg, fg: C.redInk, dot: true, padX: 12, h: 28, r: 14 });
+        const lw = tw(g, 'INAVUJA', F);
+        pill(g, 'INAVUJA', t.x + W - 14 - (lw + 48), t.y + 16, { font: F, bg: C.redBg, fg: C.redInk, dot: true, padX: 12, h: 28, r: 14 });
       }
     }, 24, 1.5);
   });
@@ -660,8 +660,13 @@ function sheria3(g, env) {
   if (rp > 0) {
     popIn(g, rp, 229, 835, () => {
       g.save(); g.fillStyle = '#059669'; rr(g, 104, 808, 250, 54, 27); g.fill(); g.restore();
-      iconArrowsRotate(g, 140, 835, 28, C.cream, 3.4);
-      T(g, 'REVOKE + ROTATE', 166, 842, '800 20px Sora, sans-serif', C.cream);
+      const F = '800 18px Sora, sans-serif';
+      const label = 'REVOKE & ROTATE';
+      const lw = tw(g, label, F);
+      const total = 26 + 10 + lw;
+      const sx = 104 + (250 - total) / 2;
+      iconArrowsRotate(g, sx + 13, 835, 26, C.cream, 3.2);
+      T(g, label, sx + 36, 842, F, C.cream);
     }, 14, 1.6);
   }
 
