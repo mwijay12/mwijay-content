@@ -1,0 +1,13 @@
+{
+  "title": "Siri za Tech TZ #01 - API Key Leak",
+  "series": "Siri za Tech TZ",
+  "episode_no": "01",
+  "track": "altraware-business-reel",
+  "language": "sw",
+  "tts_engine": "gemini",
+  "gemini_voice": "Kore",
+  "gemini_style": "Speak in crisp, clear, natural Tanzanian Swahili (Kiswahili sanifu) with the bright, confident energy of a modern female tech presenter on a viral business-tech reel. Hook: urgent, dramatic, punchy warning. Sababu: clear and explanatory. Vyuoni: brisk list rhythm. Three rules: firm and authoritative. Save line: warm and motivating. Final line: friendly and upbeat. Pronounce English tech words naturally in English inside the Swahili flow. The word Siri in the final line means episode.",
+  "music_track": "studio/music/sw_eastafrica_groove.mp3",
+  "music_db": -16.0,
+  "fps": 60
+}

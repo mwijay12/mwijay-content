@@ -1,0 +1,566 @@
+{
+ "fps": 60,
+ "dur": 33.9667,
+ "total": 2038,
+ "scenes": [
+  {
+   "id": "hook",
+   "line": "L01",
+   "from": 0.0,
+   "to": 2.983
+  },
+  {
+   "id": "sababu",
+   "line": "L02",
+   "from": 2.983,
+   "to": 8.953
+  },
+  {
+   "id": "vyujo",
+   "line": "L03",
+   "from": 8.953,
+   "to": 14.603
+  },
+  {
+   "id": "sheria1",
+   "line": "L04",
+   "from": 14.603,
+   "to": 19.533
+  },
+  {
+   "id": "sheria2",
+   "line": "L05",
+   "from": 19.533,
+   "to": 25.113
+  },
+  {
+   "id": "sheria3",
+   "line": "L06",
+   "from": 25.113,
+   "to": 29.9667
+  },
+  {
+   "id": "outro",
+   "line": "L07+L08",
+   "from": 29.9667,
+   "to": 33.9667
+  }
+ ],
+ "lines": [
+  {
+   "id": "L01",
+   "text": "Ukipost hii kitu moja tu, hacker anachukua akaunti yako leo.",
+   "tts": "Ukipost hii kitu moja tu, hacker anachukua akaunti yako leo.",
+   "start": 0.14,
+   "end": 2.833,
+   "dur": 2.693,
+   "words": [
+    {
+     "w": "Ukipost",
+     "s": 0.14,
+     "e": 0.525
+    },
+    {
+     "w": "hii",
+     "s": 0.525,
+     "e": 0.653
+    },
+    {
+     "w": "kitu",
+     "s": 0.653,
+     "e": 0.91
+    },
+    {
+     "w": "moja",
+     "s": 0.91,
+     "e": 1.166
+    },
+    {
+     "w": "tu,",
+     "s": 1.166,
+     "e": 1.294
+    },
+    {
+     "w": "hacker",
+     "s": 1.294,
+     "e": 1.551
+    },
+    {
+     "w": "anachukua",
+     "s": 1.551,
+     "e": 2.064
+    },
+    {
+     "w": "akaunti",
+     "s": 2.064,
+     "e": 2.449
+    },
+    {
+     "w": "yako",
+     "s": 2.449,
+     "e": 2.705
+    },
+    {
+     "w": "leo.",
+     "s": 2.705,
+     "e": 2.833
+    }
+   ]
+  },
+  {
+   "id": "L02",
+   "text": "API key ni funguo ya akaunti yako ya Instagram au Facebook. Mtu akiipata, huingia bila password.",
+   "tts": "API key ni funguo ya akaunti yako ya Instagram au Facebook. Mtu akiipata, huingia bila password.",
+   "start": 3.133,
+   "end": 8.813,
+   "dur": 5.68,
+   "words": [
+    {
+     "w": "API",
+     "s": 3.133,
+     "e": 3.475
+    },
+    {
+     "w": "key",
+     "s": 3.475,
+     "e": 3.646
+    },
+    {
+     "w": "ni",
+     "s": 3.646,
+     "e": 3.817
+    },
+    {
+     "w": "funguo",
+     "s": 3.817,
+     "e": 4.158
+    },
+    {
+     "w": "ya",
+     "s": 4.158,
+     "e": 4.329
+    },
+    {
+     "w": "akaunti",
+     "s": 4.329,
+     "e": 4.842
+    },
+    {
+     "w": "yako",
+     "s": 4.842,
+     "e": 5.184
+    },
+    {
+     "w": "ya",
+     "s": 5.184,
+     "e": 5.355
+    },
+    {
+     "w": "Instagram",
+     "s": 5.355,
+     "e": 5.868
+    },
+    {
+     "w": "au",
+     "s": 5.868,
+     "e": 6.038
+    },
+    {
+     "w": "Facebook.",
+     "s": 6.038,
+     "e": 6.551
+    },
+    {
+     "w": "Mtu",
+     "s": 6.551,
+     "e": 6.722
+    },
+    {
+     "w": "akiipata,",
+     "s": 6.722,
+     "e": 7.406
+    },
+    {
+     "w": "huingia",
+     "s": 7.576,
+     "e": 7.988
+    },
+    {
+     "w": "bila",
+     "s": 7.988,
+     "e": 8.401
+    },
+    {
+     "w": "password.",
+     "s": 8.401,
+     "e": 8.813
+    }
+   ]
+  },
+  {
+   "id": "L03",
+   "text": "Nyingi zinavuja kupitia screenshots, WhatsApp, TikTok na repos za GitHub bila kujua.",
+   "tts": "Nyingi zinavuja kupitia screenshots, WhatsApp, TikTok na repos za GitHub bila kujua.",
+   "start": 9.093,
+   "end": 14.453,
+   "dur": 5.36,
+   "words": [
+    {
+     "w": "Nyingi",
+     "s": 9.093,
+     "e": 9.459
+    },
+    {
+     "w": "zinavuja",
+     "s": 9.459,
+     "e": 10.191
+    },
+    {
+     "w": "kupitia",
+     "s": 10.191,
+     "e": 10.74
+    },
+    {
+     "w": "screenshots,",
+     "s": 10.74,
+     "e": 11.106
+    },
+    {
+     "w": "WhatsApp,",
+     "s": 11.283,
+     "e": 11.867
+    },
+    {
+     "w": "TikTok",
+     "s": 12.145,
+     "e": 12.529
+    },
+    {
+     "w": "na",
+     "s": 12.529,
+     "e": 12.722
+    },
+    {
+     "w": "repos",
+     "s": 12.722,
+     "e": 13.106
+    },
+    {
+     "w": "za",
+     "s": 13.106,
+     "e": 13.299
+    },
+    {
+     "w": "GitHub",
+     "s": 13.299,
+     "e": 13.684
+    },
+    {
+     "w": "bila",
+     "s": 13.684,
+     "e": 14.068
+    },
+    {
+     "w": "kujua.",
+     "s": 14.068,
+     "e": 14.453
+    }
+   ]
+  },
+  {
+   "id": "L04",
+   "text": "Sheria ya kwanza: usipige picha ya key yako. Ficha kabla ya kupost.",
+   "tts": "Sheria ya kwanza: usipige picha ya key yako. Ficha kabla ya kupost.",
+   "start": 14.753,
+   "end": 19.393,
+   "dur": 4.64,
+   "words": [
+    {
+     "w": "Sheria",
+     "s": 14.753,
+     "e": 15.151
+    },
+    {
+     "w": "ya",
+     "s": 15.151,
+     "e": 15.349
+    },
+    {
+     "w": "kwanza:",
+     "s": 15.349,
+     "e": 15.747
+    },
+    {
+     "w": "usipige",
+     "s": 15.891,
+     "e": 16.584
+    },
+    {
+     "w": "picha",
+     "s": 16.584,
+     "e": 17.045
+    },
+    {
+     "w": "ya",
+     "s": 17.045,
+     "e": 17.276
+    },
+    {
+     "w": "key",
+     "s": 17.276,
+     "e": 17.507
+    },
+    {
+     "w": "yako.",
+     "s": 17.507,
+     "e": 17.969
+    },
+    {
+     "w": "Ficha",
+     "s": 18.237,
+     "e": 18.567
+    },
+    {
+     "w": "kabla",
+     "s": 18.567,
+     "e": 18.898
+    },
+    {
+     "w": "ya",
+     "s": 18.898,
+     "e": 19.063
+    },
+    {
+     "w": "kupost.",
+     "s": 19.063,
+     "e": 19.393
+    }
+   ]
+  },
+  {
+   "id": "L05",
+   "text": "Sheria ya pili: weka key kwenye environment variables tu, wala usiipush GitHub.",
+   "tts": "Sheria ya pili: weka key kwenye environment variables tu, wala usiipush GitHub.",
+   "start": 19.673,
+   "end": 24.963,
+   "dur": 5.29,
+   "words": [
+    {
+     "w": "Sheria",
+     "s": 19.673,
+     "e": 20.077
+    },
+    {
+     "w": "ya",
+     "s": 20.077,
+     "e": 20.279
+    },
+    {
+     "w": "pili:",
+     "s": 20.279,
+     "e": 20.682
+    },
+    {
+     "w": "weka",
+     "s": 20.973,
+     "e": 21.364
+    },
+    {
+     "w": "key",
+     "s": 21.364,
+     "e": 21.559
+    },
+    {
+     "w": "kwenye",
+     "s": 21.559,
+     "e": 21.755
+    },
+    {
+     "w": "environment",
+     "s": 21.755,
+     "e": 22.536
+    },
+    {
+     "w": "variables",
+     "s": 22.536,
+     "e": 23.122
+    },
+    {
+     "w": "tu,",
+     "s": 23.122,
+     "e": 23.317
+    },
+    {
+     "w": "wala",
+     "s": 23.598,
+     "e": 23.988
+    },
+    {
+     "w": "usiipush",
+     "s": 23.988,
+     "e": 24.573
+    },
+    {
+     "w": "GitHub.",
+     "s": 24.573,
+     "e": 24.963
+    }
+   ]
+  },
+  {
+   "id": "L06",
+   "text": "Sheria ya tatu: ikileak, revoke mara moja na badilisha key mpya.",
+   "tts": "Sheria ya tatu: ikileak, revoke mara moja na badilisha key mpya.",
+   "start": 25.263,
+   "end": 29.704,
+   "dur": 4.441,
+   "words": [
+    {
+     "w": "Sheria",
+     "s": 25.263,
+     "e": 25.667
+    },
+    {
+     "w": "ya",
+     "s": 25.667,
+     "e": 25.87
+    },
+    {
+     "w": "tatu:",
+     "s": 25.87,
+     "e": 26.274
+    },
+    {
+     "w": "ikileak,",
+     "s": 26.612,
+     "e": 27.288
+    },
+    {
+     "w": "revoke",
+     "s": 27.409,
+     "e": 27.762
+    },
+    {
+     "w": "mara",
+     "s": 27.762,
+     "e": 28.115
+    },
+    {
+     "w": "moja",
+     "s": 28.115,
+     "e": 28.468
+    },
+    {
+     "w": "na",
+     "s": 28.468,
+     "e": 28.645
+    },
+    {
+     "w": "badilisha",
+     "s": 28.645,
+     "e": 29.351
+    },
+    {
+     "w": "key",
+     "s": 29.351,
+     "e": 29.527
+    },
+    {
+     "w": "mpya.",
+     "s": 29.527,
+     "e": 29.704
+    }
+   ]
+  },
+  {
+   "id": "L07",
+   "text": "Save hii usiisahau.",
+   "tts": "Save hii usiisahau!",
+   "start": 30.044,
+   "end": 31.191,
+   "dur": 1.147,
+   "words": [
+    {
+     "w": "Save",
+     "s": 30.044,
+     "e": 30.235
+    },
+    {
+     "w": "hii",
+     "s": 30.235,
+     "e": 30.426
+    },
+    {
+     "w": "usiisahau!",
+     "s": 30.426,
+     "e": 31.191
+    }
+   ]
+  },
+  {
+   "id": "L08",
+   "text": "Link na maelezo yapo chini — tuonane kwenye Siri namba mbili.",
+   "tts": "Link na maelezo yapo chini — tuonane kwenye Siri namba mbili.",
+   "start": 31.331,
+   "end": 33.771,
+   "dur": 2.44,
+   "words": [
+    {
+     "w": "Link",
+     "s": 31.331,
+     "e": 31.459
+    },
+    {
+     "w": "na",
+     "s": 31.459,
+     "e": 31.588
+    },
+    {
+     "w": "maelezo",
+     "s": 31.588,
+     "e": 31.973
+    },
+    {
+     "w": "yapo",
+     "s": 31.973,
+     "e": 32.23
+    },
+    {
+     "w": "chini",
+     "s": 32.23,
+     "e": 32.487
+    },
+    {
+     "w": "—",
+     "s": 32.487,
+     "e": 32.615
+    },
+    {
+     "w": "tuonane",
+     "s": 32.615,
+     "e": 32.872
+    },
+    {
+     "w": "kwenye",
+     "s": 32.872,
+     "e": 33.0
+    },
+    {
+     "w": "Siri",
+     "s": 33.0,
+     "e": 33.257
+    },
+    {
+     "w": "namba",
+     "s": 33.257,
+     "e": 33.514
+    },
+    {
+     "w": "mbili.",
+     "s": 33.514,
+     "e": 33.771
+    }
+   ]
+  }
+ ]
+}
